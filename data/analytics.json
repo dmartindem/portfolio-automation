@@ -1,16 +1,17 @@
 {
- "generated_utc": "2026-12-18T15:57:40.601825+00:00",
+ "generated_utc": "2026-12-18T16:53:28.364254+00:00",
  "window": {
   "start": "2021-12-21",
   "end": "2026-12-17",
   "observations": 1253
  },
  "coverage": {
-  "tickers_used": 55,
+  "tickers_used": 54,
   "tickers_requested": 58,
-  "book_pct_covered": 91.89,
+  "book_pct_covered": 91.78,
   "dropped": [
    "ELMT",
+   "HOOD",
    "HQ",
    "SPCX"
   ]
@@ -18,139 +19,139 @@
  "caveat": "BACKTEST OF THE CURRENT BOOK. This series assumes today's weights were held for the whole window. It is not realised past performance. Options and cash are excluded and weights renormalised over priceable holdings.",
  "risk_free_rate_annual": 0.035,
  "risk_metrics": {
-  "annualised_volatility": 0.3094984211334761,
-  "annualised_return": 0.3231193167154791,
-  "beta": 1.5279218800488985,
-  "sharpe": 0.7920805250522619,
-  "sortino": 1.250606869344763,
-  "tracking_error": 0.17922762010240453,
-  "information_ratio": 0.891874792810132,
-  "max_drawdown": -0.383536837381659,
+  "annualised_volatility": 0.30937262132281695,
+  "annualised_return": 0.322749599628241,
+  "beta": 1.527059435339629,
+  "sharpe": 0.7914982680490806,
+  "sortino": 1.249929553044023,
+  "tracking_error": 0.1791596252768026,
+  "information_ratio": 0.8906516503932549,
+  "max_drawdown": -0.3834051825089798,
   "max_drawdown_days": 474,
-  "var_95_1d": -0.03146379286142657,
-  "var_99_1d": -0.04494706598023264,
-  "var_95_cornish_fisher": -0.02737011378866755,
-  "cvar_95_1d": -0.040689190284200996,
-  "downside_deviation": 0.19602296926666596,
-  "skew": 0.39362454771285776,
-  "excess_kurtosis": 3.439170911545801,
-  "up_capture": 1.6461232125734007,
-  "down_capture": 1.55949892790117
+  "var_95_1d": -0.03146740070474935,
+  "var_99_1d": -0.04498900745200079,
+  "var_95_cornish_fisher": -0.02735399033553075,
+  "cvar_95_1d": -0.04066397789868001,
+  "downside_deviation": 0.19590535591583802,
+  "skew": 0.3944979496001087,
+  "excess_kurtosis": 3.4406083333392363,
+  "up_capture": 1.6450697850520521,
+  "down_capture": 1.5586170603526077
  },
  "benchmarks": {
   "SPY": {
-   "annualised_volatility": 0.17608362931647314,
-   "annualised_return": 0.12780173466006195,
-   "beta": 1.0007987220447285,
-   "sharpe": 0.48442365539988763,
-   "sortino": 0.6687344491018427,
+   "annualised_volatility": 0.1760835641280768,
+   "annualised_return": 0.12780173765025737,
+   "beta": 1.0007987220447283,
+   "sharpe": 0.48442384980434017,
+   "sortino": 0.6687346470030272,
    "tracking_error": 0.0,
    "information_ratio": null,
-   "max_drawdown": -0.24496404133679173,
+   "max_drawdown": -0.24496382047506737,
    "max_drawdown_days": 488,
-   "var_95_1d": -0.016838472984262,
-   "var_99_1d": -0.030865921865896397,
-   "var_95_cornish_fisher": -0.014895791588125498,
-   "cvar_95_1d": -0.025527530667725395,
-   "downside_deviation": 0.1275529853204473,
-   "skew": 0.299722512453848,
-   "excess_kurtosis": 8.543392792826781,
+   "var_95_1d": -0.016838447621194862,
+   "var_99_1d": -0.030866139172336528,
+   "var_95_cornish_fisher": -0.014895767543903758,
+   "cvar_95_1d": -0.02552752520216291,
+   "downside_deviation": 0.12755295153984483,
+   "skew": 0.29972531174120004,
+   "excess_kurtosis": 8.543433790596659,
    "up_capture": 1.0,
    "down_capture": 1.0
   },
   "QQQ": {
-   "annualised_volatility": 0.2384222528390473,
-   "annualised_return": 0.15836169741715045,
-   "beta": 1.2902416721697167,
-   "sharpe": 0.46996269403392144,
-   "sortino": 0.6678768098820683,
-   "tracking_error": 0.08891251874045912,
-   "information_ratio": 0.300863019867843,
-   "max_drawdown": -0.35118717577442826,
+   "annualised_volatility": 0.23842235450340848,
+   "annualised_return": 0.15836178331967576,
+   "beta": 1.2902429202853756,
+   "sharpe": 0.46996280486004427,
+   "sortino": 0.6678768910097688,
+   "tracking_error": 0.08891256023844883,
+   "information_ratio": 0.3008636841614355,
+   "max_drawdown": -0.3511872031077722,
    "max_drawdown_days": 493,
-   "var_95_1d": -0.02377141504498852,
-   "var_99_1d": -0.04044100863278782,
-   "var_95_cornish_fisher": -0.022016891408050975,
-   "cvar_95_1d": -0.03413120366956988,
-   "downside_deviation": 0.16776980815018988,
-   "skew": 0.15341192741572082,
-   "excess_kurtosis": 4.772639080248617,
-   "up_capture": 1.3252443093744157,
-   "down_capture": 1.3367699288018182
+   "var_95_1d": -0.023771438328454454,
+   "var_99_1d": -0.040441067294739765,
+   "var_95_cornish_fisher": -0.022016909330377737,
+   "cvar_95_1d": -0.03413120641000563,
+   "downside_deviation": 0.1677698988721542,
+   "skew": 0.15341097993869968,
+   "excess_kurtosis": 4.7726243711089404,
+   "up_capture": 1.3252447726301415,
+   "down_capture": 1.3367702603481515
   },
   "RSP": {
-   "annualised_volatility": 0.16230210011371227,
-   "annualised_return": 0.09743552256703558,
-   "beta": 0.8375639028077275,
-   "sharpe": 0.3573168113140181,
-   "sortino": 0.5177002845759807,
-   "tracking_error": 0.07382943158642889,
-   "information_ratio": -0.3698498810111899,
-   "max_drawdown": -0.21384364273004486,
+   "annualised_volatility": 0.16230226660772334,
+   "annualised_return": 0.09743550447349025,
+   "beta": 0.8375649477183682,
+   "sharpe": 0.3573163431488106,
+   "sortino": 0.5176997514667098,
+   "tracking_error": 0.07382946388362532,
+   "information_ratio": -0.3698499785424217,
+   "max_drawdown": -0.21384388025408574,
    "max_drawdown_days": 517,
-   "var_95_1d": -0.015079664786288948,
-   "var_99_1d": -0.028274286414425222,
-   "var_95_cornish_fisher": -0.015147965775231797,
-   "cvar_95_1d": -0.022806105501110337,
-   "downside_deviation": 0.11202093297997553,
-   "skew": 0.08901161232479156,
-   "excess_kurtosis": 5.054703087637249,
-   "up_capture": 0.8255177929124061,
-   "down_capture": 0.8336451067860322
+   "var_95_1d": -0.015079733834832765,
+   "var_99_1d": -0.028274289513294443,
+   "var_95_cornish_fisher": -0.015147955804883042,
+   "cvar_95_1d": -0.02280613495098494,
+   "downside_deviation": 0.11202101647669852,
+   "skew": 0.08901775919844664,
+   "excess_kurtosis": 5.054741305978103,
+   "up_capture": 0.8255184944132369,
+   "down_capture": 0.8336459481983924
   }
  },
  "risk_decomposition": {
-  "portfolio_volatility": 0.30949842113347603,
-  "diversification_ratio": 1.3828765007262336,
-  "hhi": 0.13578162537096417,
-  "effective_n": 7.364766751524262,
+  "portfolio_volatility": 0.3093726213228169,
+  "diversification_ratio": 1.382433687001634,
+  "hhi": 0.1361058574653468,
+  "effective_n": 7.347222365169733,
   "contributions": [
    {
     "ticker": "ASTS",
-    "weight_pct": 11.57,
-    "risk_share_pct": 29.64,
+    "weight_pct": 11.58,
+    "risk_share_pct": 29.7,
     "flag": true
    },
    {
     "ticker": "VUG",
-    "weight_pct": 30.32,
-    "risk_share_pct": 20.6,
+    "weight_pct": 30.36,
+    "risk_share_pct": 20.63,
     "flag": true
    },
    {
     "ticker": "NVDA",
-    "weight_pct": 10.35,
-    "risk_share_pct": 13.9,
+    "weight_pct": 10.36,
+    "risk_share_pct": 13.92,
     "flag": false
    },
    {
     "ticker": "VOOG",
-    "weight_pct": 9.36,
-    "risk_share_pct": 6.08,
+    "weight_pct": 9.37,
+    "risk_share_pct": 6.09,
     "flag": false
    },
    {
     "ticker": "MSFT",
-    "weight_pct": 5.59,
-    "risk_share_pct": 3.37,
+    "weight_pct": 5.6,
+    "risk_share_pct": 3.38,
     "flag": false
    },
    {
     "ticker": "QQQ",
-    "weight_pct": 4.46,
-    "risk_share_pct": 3.1,
+    "weight_pct": 4.47,
+    "risk_share_pct": 3.11,
     "flag": false
    },
    {
     "ticker": "AAPL",
-    "weight_pct": 4.86,
+    "weight_pct": 4.87,
     "risk_share_pct": 2.67,
     "flag": false
    },
    {
     "ticker": "AMZN",
     "weight_pct": 2.94,
-    "risk_share_pct": 2.32,
+    "risk_share_pct": 2.33,
     "flag": false
    },
    {
@@ -162,19 +163,19 @@
    {
     "ticker": "AMD",
     "weight_pct": 1.27,
-    "risk_share_pct": 1.7,
+    "risk_share_pct": 1.71,
     "flag": false
    },
    {
     "ticker": "PLTR",
     "weight_pct": 1.32,
-    "risk_share_pct": 1.69,
+    "risk_share_pct": 1.7,
     "flag": false
    },
    {
     "ticker": "GOOGL",
     "weight_pct": 2.44,
-    "risk_share_pct": 1.61,
+    "risk_share_pct": 1.62,
     "flag": false
    },
    {
@@ -186,7 +187,7 @@
    {
     "ticker": "QQQM",
     "weight_pct": 1.82,
-    "risk_share_pct": 1.25,
+    "risk_share_pct": 1.26,
     "flag": false
    },
    {
@@ -196,14 +197,14 @@
     "flag": false
    },
    {
-    "ticker": "IUSG",
-    "weight_pct": 1.63,
-    "risk_share_pct": 1.05,
+    "ticker": "TQQQ",
+    "weight_pct": 0.51,
+    "risk_share_pct": 1.06,
     "flag": false
    },
    {
-    "ticker": "TQQQ",
-    "weight_pct": 0.51,
+    "ticker": "IUSG",
+    "weight_pct": 1.63,
     "risk_share_pct": 1.05,
     "flag": false
    },
@@ -215,7 +216,7 @@
    },
    {
     "ticker": "TSLA",
-    "weight_pct": 0.67,
+    "weight_pct": 0.68,
     "risk_share_pct": 0.79,
     "flag": false
    },
@@ -276,12 +277,6 @@
    {
     "ticker": "IWM",
     "weight_pct": 0.29,
-    "risk_share_pct": 0.16,
-    "flag": false
-   },
-   {
-    "ticker": "HOOD",
-    "weight_pct": 0.12,
     "risk_share_pct": 0.16,
     "flag": false
    },
@@ -370,14 +365,14 @@
     "flag": false
    },
    {
-    "ticker": "BULL",
-    "weight_pct": 0.1,
-    "risk_share_pct": 0.04,
+    "ticker": "ORLY",
+    "weight_pct": 0.26,
+    "risk_share_pct": 0.03,
     "flag": false
    },
    {
-    "ticker": "ORLY",
-    "weight_pct": 0.26,
+    "ticker": "BULL",
+    "weight_pct": 0.1,
     "risk_share_pct": 0.03,
     "flag": false
    },
@@ -447,139 +442,139 @@
     "observations": 1253
    },
    "risk_metrics": {
-    "annualised_volatility": 0.3094984211334761,
-    "annualised_return": 0.3231193167154791,
-    "beta": 1.5279218800488985,
-    "sharpe": 0.7920805250522619,
-    "sortino": 1.250606869344763,
-    "tracking_error": 0.17922762010240453,
-    "information_ratio": 0.891874792810132,
-    "max_drawdown": -0.383536837381659,
+    "annualised_volatility": 0.30937262132281695,
+    "annualised_return": 0.322749599628241,
+    "beta": 1.527059435339629,
+    "sharpe": 0.7914982680490806,
+    "sortino": 1.249929553044023,
+    "tracking_error": 0.1791596252768026,
+    "information_ratio": 0.8906516503932549,
+    "max_drawdown": -0.3834051825089798,
     "max_drawdown_days": 474,
-    "var_95_1d": -0.03146379286142657,
-    "var_99_1d": -0.04494706598023264,
-    "var_95_cornish_fisher": -0.02737011378866755,
-    "cvar_95_1d": -0.040689190284200996,
-    "downside_deviation": 0.19602296926666596,
-    "skew": 0.39362454771285776,
-    "excess_kurtosis": 3.439170911545801,
-    "up_capture": 1.6461232125734007,
-    "down_capture": 1.55949892790117
+    "var_95_1d": -0.03146740070474935,
+    "var_99_1d": -0.04498900745200079,
+    "var_95_cornish_fisher": -0.02735399033553075,
+    "cvar_95_1d": -0.04066397789868001,
+    "downside_deviation": 0.19590535591583802,
+    "skew": 0.3944979496001087,
+    "excess_kurtosis": 3.4406083333392363,
+    "up_capture": 1.6450697850520521,
+    "down_capture": 1.5586170603526077
    },
    "benchmarks": {
     "SPY": {
-     "annualised_volatility": 0.17608362931647314,
-     "annualised_return": 0.12780173466006195,
-     "beta": 1.0007987220447285,
-     "sharpe": 0.48442365539988763,
-     "sortino": 0.6687344491018427,
+     "annualised_volatility": 0.1760835641280768,
+     "annualised_return": 0.12780173765025737,
+     "beta": 1.0007987220447283,
+     "sharpe": 0.48442384980434017,
+     "sortino": 0.6687346470030272,
      "tracking_error": 0.0,
      "information_ratio": null,
-     "max_drawdown": -0.24496404133679173,
+     "max_drawdown": -0.24496382047506737,
      "max_drawdown_days": 488,
-     "var_95_1d": -0.016838472984262,
-     "var_99_1d": -0.030865921865896397,
-     "var_95_cornish_fisher": -0.014895791588125498,
-     "cvar_95_1d": -0.025527530667725395,
-     "downside_deviation": 0.1275529853204473,
-     "skew": 0.299722512453848,
-     "excess_kurtosis": 8.543392792826781,
+     "var_95_1d": -0.016838447621194862,
+     "var_99_1d": -0.030866139172336528,
+     "var_95_cornish_fisher": -0.014895767543903758,
+     "cvar_95_1d": -0.02552752520216291,
+     "downside_deviation": 0.12755295153984483,
+     "skew": 0.29972531174120004,
+     "excess_kurtosis": 8.543433790596659,
      "up_capture": 1.0,
      "down_capture": 1.0
     },
     "QQQ": {
-     "annualised_volatility": 0.2384222528390473,
-     "annualised_return": 0.15836169741715045,
-     "beta": 1.2902416721697167,
-     "sharpe": 0.46996269403392144,
-     "sortino": 0.6678768098820683,
-     "tracking_error": 0.08891251874045912,
-     "information_ratio": 0.300863019867843,
-     "max_drawdown": -0.35118717577442826,
+     "annualised_volatility": 0.23842235450340848,
+     "annualised_return": 0.15836178331967576,
+     "beta": 1.2902429202853756,
+     "sharpe": 0.46996280486004427,
+     "sortino": 0.6678768910097688,
+     "tracking_error": 0.08891256023844883,
+     "information_ratio": 0.3008636841614355,
+     "max_drawdown": -0.3511872031077722,
      "max_drawdown_days": 493,
-     "var_95_1d": -0.02377141504498852,
-     "var_99_1d": -0.04044100863278782,
-     "var_95_cornish_fisher": -0.022016891408050975,
-     "cvar_95_1d": -0.03413120366956988,
-     "downside_deviation": 0.16776980815018988,
-     "skew": 0.15341192741572082,
-     "excess_kurtosis": 4.772639080248617,
-     "up_capture": 1.3252443093744157,
-     "down_capture": 1.3367699288018182
+     "var_95_1d": -0.023771438328454454,
+     "var_99_1d": -0.040441067294739765,
+     "var_95_cornish_fisher": -0.022016909330377737,
+     "cvar_95_1d": -0.03413120641000563,
+     "downside_deviation": 0.1677698988721542,
+     "skew": 0.15341097993869968,
+     "excess_kurtosis": 4.7726243711089404,
+     "up_capture": 1.3252447726301415,
+     "down_capture": 1.3367702603481515
     },
     "RSP": {
-     "annualised_volatility": 0.16230210011371227,
-     "annualised_return": 0.09743552256703558,
-     "beta": 0.8375639028077275,
-     "sharpe": 0.3573168113140181,
-     "sortino": 0.5177002845759807,
-     "tracking_error": 0.07382943158642889,
-     "information_ratio": -0.3698498810111899,
-     "max_drawdown": -0.21384364273004486,
+     "annualised_volatility": 0.16230226660772334,
+     "annualised_return": 0.09743550447349025,
+     "beta": 0.8375649477183682,
+     "sharpe": 0.3573163431488106,
+     "sortino": 0.5176997514667098,
+     "tracking_error": 0.07382946388362532,
+     "information_ratio": -0.3698499785424217,
+     "max_drawdown": -0.21384388025408574,
      "max_drawdown_days": 517,
-     "var_95_1d": -0.015079664786288948,
-     "var_99_1d": -0.028274286414425222,
-     "var_95_cornish_fisher": -0.015147965775231797,
-     "cvar_95_1d": -0.022806105501110337,
-     "downside_deviation": 0.11202093297997553,
-     "skew": 0.08901161232479156,
-     "excess_kurtosis": 5.054703087637249,
-     "up_capture": 0.8255177929124061,
-     "down_capture": 0.8336451067860322
+     "var_95_1d": -0.015079733834832765,
+     "var_99_1d": -0.028274289513294443,
+     "var_95_cornish_fisher": -0.015147955804883042,
+     "cvar_95_1d": -0.02280613495098494,
+     "downside_deviation": 0.11202101647669852,
+     "skew": 0.08901775919844664,
+     "excess_kurtosis": 5.054741305978103,
+     "up_capture": 0.8255184944132369,
+     "down_capture": 0.8336459481983924
     }
    },
    "risk_decomposition": {
-    "portfolio_volatility": 0.30949842113347603,
-    "diversification_ratio": 1.3828765007262336,
-    "hhi": 0.13578162537096417,
-    "effective_n": 7.364766751524262,
+    "portfolio_volatility": 0.3093726213228169,
+    "diversification_ratio": 1.382433687001634,
+    "hhi": 0.1361058574653468,
+    "effective_n": 7.347222365169733,
     "contributions": [
      {
       "ticker": "ASTS",
-      "weight_pct": 11.57,
-      "risk_share_pct": 29.64,
+      "weight_pct": 11.58,
+      "risk_share_pct": 29.7,
       "flag": true
      },
      {
       "ticker": "VUG",
-      "weight_pct": 30.32,
-      "risk_share_pct": 20.6,
+      "weight_pct": 30.36,
+      "risk_share_pct": 20.63,
       "flag": true
      },
      {
       "ticker": "NVDA",
-      "weight_pct": 10.35,
-      "risk_share_pct": 13.9,
+      "weight_pct": 10.36,
+      "risk_share_pct": 13.92,
       "flag": false
      },
      {
       "ticker": "VOOG",
-      "weight_pct": 9.36,
-      "risk_share_pct": 6.08,
+      "weight_pct": 9.37,
+      "risk_share_pct": 6.09,
       "flag": false
      },
      {
       "ticker": "MSFT",
-      "weight_pct": 5.59,
-      "risk_share_pct": 3.37,
+      "weight_pct": 5.6,
+      "risk_share_pct": 3.38,
       "flag": false
      },
      {
       "ticker": "QQQ",
-      "weight_pct": 4.46,
-      "risk_share_pct": 3.1,
+      "weight_pct": 4.47,
+      "risk_share_pct": 3.11,
       "flag": false
      },
      {
       "ticker": "AAPL",
-      "weight_pct": 4.86,
+      "weight_pct": 4.87,
       "risk_share_pct": 2.67,
       "flag": false
      },
      {
       "ticker": "AMZN",
       "weight_pct": 2.94,
-      "risk_share_pct": 2.32,
+      "risk_share_pct": 2.33,
       "flag": false
      },
      {
@@ -591,19 +586,19 @@
      {
       "ticker": "AMD",
       "weight_pct": 1.27,
-      "risk_share_pct": 1.7,
+      "risk_share_pct": 1.71,
       "flag": false
      },
      {
       "ticker": "PLTR",
       "weight_pct": 1.32,
-      "risk_share_pct": 1.69,
+      "risk_share_pct": 1.7,
       "flag": false
      },
      {
       "ticker": "GOOGL",
       "weight_pct": 2.44,
-      "risk_share_pct": 1.61,
+      "risk_share_pct": 1.62,
       "flag": false
      },
      {
@@ -615,7 +610,7 @@
      {
       "ticker": "QQQM",
       "weight_pct": 1.82,
-      "risk_share_pct": 1.25,
+      "risk_share_pct": 1.26,
       "flag": false
      },
      {
@@ -625,14 +620,14 @@
       "flag": false
      },
      {
-      "ticker": "IUSG",
-      "weight_pct": 1.63,
-      "risk_share_pct": 1.05,
+      "ticker": "TQQQ",
+      "weight_pct": 0.51,
+      "risk_share_pct": 1.06,
       "flag": false
      },
      {
-      "ticker": "TQQQ",
-      "weight_pct": 0.51,
+      "ticker": "IUSG",
+      "weight_pct": 1.63,
       "risk_share_pct": 1.05,
       "flag": false
      },
@@ -644,7 +639,7 @@
      },
      {
       "ticker": "TSLA",
-      "weight_pct": 0.67,
+      "weight_pct": 0.68,
       "risk_share_pct": 0.79,
       "flag": false
      },
@@ -705,12 +700,6 @@
      {
       "ticker": "IWM",
       "weight_pct": 0.29,
-      "risk_share_pct": 0.16,
-      "flag": false
-     },
-     {
-      "ticker": "HOOD",
-      "weight_pct": 0.12,
       "risk_share_pct": 0.16,
       "flag": false
      },
@@ -799,14 +788,14 @@
       "flag": false
      },
      {
-      "ticker": "BULL",
-      "weight_pct": 0.1,
-      "risk_share_pct": 0.04,
+      "ticker": "ORLY",
+      "weight_pct": 0.26,
+      "risk_share_pct": 0.03,
       "flag": false
      },
      {
-      "ticker": "ORLY",
-      "weight_pct": 0.26,
+      "ticker": "BULL",
+      "weight_pct": 0.1,
       "risk_share_pct": 0.03,
       "flag": false
      },
@@ -870,425 +859,416 @@
     "available": true,
     "method": "additive: weight x annualised excess return / portfolio volatility",
     "observations": 1253,
-    "sharpe": 0.792081,
-    "excess_return_annual": 0.245148,
-    "volatility_annual": 0.309498,
-    "identity_residual": 1.1102230246251565e-16,
+    "sharpe": 0.791498,
+    "excess_return_annual": 0.244868,
+    "volatility_annual": 0.309373,
+    "identity_residual": 0.0,
     "return_shares_meaningful": true,
     "positions": [
      {
       "ticker": "ASTS",
-      "weight": 0.115682,
+      "weight": 0.11582,
       "excess_return_annual": 0.776231,
-      "sharpe_contribution": 0.290133,
-      "return_share": 0.366293,
-      "risk_share": 0.296373,
-      "marginal_sharpe_per_pp": 0.004787
+      "sharpe_contribution": 0.290599,
+      "return_share": 0.367151,
+      "risk_share": 0.296962,
+      "marginal_sharpe_per_pp": 0.004797
      },
      {
       "ticker": "NVDA",
-      "weight": 0.103493,
+      "weight": 0.103617,
       "excess_return_annual": 0.4326,
-      "sharpe_contribution": 0.144657,
-      "return_share": 0.18263,
-      "risk_share": 0.13901,
-      "marginal_sharpe_per_pp": 0.003338
+      "sharpe_contribution": 0.14489,
+      "return_share": 0.183057,
+      "risk_share": 0.139234,
+      "marginal_sharpe_per_pp": 0.003348
      },
      {
       "ticker": "VUG",
-      "weight": 0.303189,
+      "weight": 0.303552,
       "excess_return_annual": 0.089367,
-      "sharpe_contribution": 0.087545,
-      "return_share": 0.110525,
-      "risk_share": 0.205972,
-      "marginal_sharpe_per_pp": -0.002494
+      "sharpe_contribution": 0.087685,
+      "return_share": 0.110784,
+      "risk_share": 0.206268,
+      "marginal_sharpe_per_pp": -0.00249
      },
      {
       "ticker": "PLTR",
-      "weight": 0.013168,
+      "weight": 0.013184,
       "excess_return_annual": 0.665752,
-      "sharpe_contribution": 0.028325,
-      "return_share": 0.03576,
-      "risk_share": 0.016937,
-      "marginal_sharpe_per_pp": 0.011323
+      "sharpe_contribution": 0.028371,
+      "return_share": 0.035844,
+      "risk_share": 0.016952,
+      "marginal_sharpe_per_pp": 0.011342
      },
      {
       "ticker": "VOOG",
-      "weight": 0.09359,
+      "weight": 0.093702,
       "excess_return_annual": 0.089142,
-      "sharpe_contribution": 0.026956,
-      "return_share": 0.034032,
-      "risk_share": 0.060827,
-      "marginal_sharpe_per_pp": -0.002268
+      "sharpe_contribution": 0.026999,
+      "return_share": 0.034111,
+      "risk_share": 0.060916,
+      "marginal_sharpe_per_pp": -0.002264
      },
      {
       "ticker": "AAPL",
-      "weight": 0.048645,
+      "weight": 0.048703,
       "excess_return_annual": 0.141685,
-      "sharpe_contribution": 0.022269,
-      "return_share": 0.028115,
-      "risk_share": 0.026669,
-      "marginal_sharpe_per_pp": 0.000235
+      "sharpe_contribution": 0.022305,
+      "return_share": 0.028181,
+      "risk_share": 0.026711,
+      "marginal_sharpe_per_pp": 0.000239
      },
      {
       "ticker": "RKLB",
-      "weight": 0.011209,
+      "weight": 0.011222,
       "excess_return_annual": 0.591051,
-      "sharpe_contribution": 0.021406,
-      "return_share": 0.027025,
-      "risk_share": 0.01746,
-      "marginal_sharpe_per_pp": 0.006759
+      "sharpe_contribution": 0.02144,
+      "return_share": 0.027088,
+      "risk_share": 0.017479,
+      "marginal_sharpe_per_pp": 0.006777
      },
      {
       "ticker": "DELL",
-      "weight": 0.010991,
+      "weight": 0.011005,
       "excess_return_annual": 0.525421,
-      "sharpe_contribution": 0.01866,
-      "return_share": 0.023558,
-      "risk_share": 0.010632,
-      "marginal_sharpe_per_pp": 0.009315
+      "sharpe_contribution": 0.01869,
+      "return_share": 0.023613,
+      "risk_share": 0.010648,
+      "marginal_sharpe_per_pp": 0.009325
      },
      {
       "ticker": "AMD",
-      "weight": 0.012733,
+      "weight": 0.012748,
       "excess_return_annual": 0.409735,
-      "sharpe_contribution": 0.016856,
-      "return_share": 0.021281,
-      "risk_share": 0.017049,
-      "marginal_sharpe_per_pp": 0.002632
+      "sharpe_contribution": 0.016883,
+      "return_share": 0.021331,
+      "risk_share": 0.017076,
+      "marginal_sharpe_per_pp": 0.002642
      },
      {
       "ticker": "QQQ",
-      "weight": 0.044619,
+      "weight": 0.044672,
       "excess_return_annual": 0.11205,
-      "sharpe_contribution": 0.016154,
-      "return_share": 0.020394,
-      "risk_share": 0.031024,
-      "marginal_sharpe_per_pp": -0.001887
+      "sharpe_contribution": 0.016179,
+      "return_share": 0.020442,
+      "risk_share": 0.03107,
+      "marginal_sharpe_per_pp": -0.001883
      },
      {
       "ticker": "GS",
-      "weight": 0.023289,
+      "weight": 0.023317,
       "excess_return_annual": 0.189736,
-      "sharpe_contribution": 0.014277,
-      "return_share": 0.018025,
-      "risk_share": 0.013169,
-      "marginal_sharpe_per_pp": 0.001652
+      "sharpe_contribution": 0.0143,
+      "return_share": 0.018067,
+      "risk_share": 0.013182,
+      "marginal_sharpe_per_pp": 0.001658
      },
      {
       "ticker": "MSFT",
-      "weight": 0.055936,
+      "weight": 0.056003,
       "excess_return_annual": 0.077854,
-      "sharpe_contribution": 0.014071,
-      "return_share": 0.017764,
-      "risk_share": 0.033719,
-      "marginal_sharpe_per_pp": -0.002259
+      "sharpe_contribution": 0.014093,
+      "return_share": 0.017806,
+      "risk_share": 0.033775,
+      "marginal_sharpe_per_pp": -0.002257
      },
      {
       "ticker": "GOOGL",
-      "weight": 0.024377,
+      "weight": 0.024406,
       "excess_return_annual": 0.158914,
-      "sharpe_contribution": 0.012516,
-      "return_share": 0.015802,
-      "risk_share": 0.016135,
-      "marginal_sharpe_per_pp": -0.000108
+      "sharpe_contribution": 0.012537,
+      "return_share": 0.015839,
+      "risk_share": 0.01616,
+      "marginal_sharpe_per_pp": -0.000104
      },
      {
       "ticker": "AMZN",
-      "weight": 0.029383,
+      "weight": 0.029418,
       "excess_return_annual": 0.121288,
-      "sharpe_contribution": 0.011515,
-      "return_share": 0.014537,
-      "risk_share": 0.023225,
-      "marginal_sharpe_per_pp": -0.002342
+      "sharpe_contribution": 0.011533,
+      "return_share": 0.014571,
+      "risk_share": 0.023259,
+      "marginal_sharpe_per_pp": -0.002337
      },
      {
       "ticker": "META",
-      "weight": 0.010665,
+      "weight": 0.010678,
       "excess_return_annual": 0.22789,
-      "sharpe_contribution": 0.007853,
-      "return_share": 0.009914,
-      "risk_share": 0.009102,
-      "marginal_sharpe_per_pp": 0.000603
+      "sharpe_contribution": 0.007865,
+      "return_share": 0.009937,
+      "risk_share": 0.009116,
+      "marginal_sharpe_per_pp": 0.000609
      },
      {
       "ticker": "QQQM",
-      "weight": 0.018174,
+      "weight": 0.018196,
       "excess_return_annual": 0.112262,
-      "sharpe_contribution": 0.006592,
-      "return_share": 0.008322,
-      "risk_share": 0.012533,
-      "marginal_sharpe_per_pp": -0.001835
+      "sharpe_contribution": 0.006603,
+      "return_share": 0.008342,
+      "risk_share": 0.012551,
+      "marginal_sharpe_per_pp": -0.001831
      },
      {
       "ticker": "NBIS",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.577089,
-      "sharpe_contribution": 0.005479,
-      "return_share": 0.006917,
-      "risk_share": 0.002768,
-      "marginal_sharpe_per_pp": 0.011184
+      "sharpe_contribution": 0.005488,
+      "return_share": 0.006933,
+      "risk_share": 0.002771,
+      "marginal_sharpe_per_pp": 0.011197
      },
      {
       "ticker": "QBTS",
-      "weight": 0.002068,
+      "weight": 0.00207,
       "excess_return_annual": 0.794283,
-      "sharpe_contribution": 0.005306,
-      "return_share": 0.006699,
-      "risk_share": 0.00275,
-      "marginal_sharpe_per_pp": 0.015129
+      "sharpe_contribution": 0.005315,
+      "return_share": 0.006715,
+      "risk_share": 0.002752,
+      "marginal_sharpe_per_pp": 0.015152
      },
      {
       "ticker": "TQQQ",
-      "weight": 0.005115,
+      "weight": 0.005121,
       "excess_return_annual": 0.294056,
-      "sharpe_contribution": 0.00486,
-      "return_share": 0.006135,
-      "risk_share": 0.010545,
-      "marginal_sharpe_per_pp": -0.00683
+      "sharpe_contribution": 0.004867,
+      "return_share": 0.00615,
+      "risk_share": 0.010561,
+      "marginal_sharpe_per_pp": -0.006818
      },
      {
       "ticker": "IUSG",
-      "weight": 0.016324,
+      "weight": 0.016343,
       "excess_return_annual": 0.087044,
-      "sharpe_contribution": 0.004591,
-      "return_share": 0.005796,
-      "risk_share": 0.010457,
-      "marginal_sharpe_per_pp": -0.002262
+      "sharpe_contribution": 0.004598,
+      "return_share": 0.00581,
+      "risk_share": 0.010472,
+      "marginal_sharpe_per_pp": -0.002258
      },
      {
       "ticker": "TSLA",
-      "weight": 0.006747,
+      "weight": 0.006755,
       "excess_return_annual": 0.188519,
-      "sharpe_contribution": 0.00411,
-      "return_share": 0.005189,
-      "risk_share": 0.007851,
-      "marginal_sharpe_per_pp": -0.003125
+      "sharpe_contribution": 0.004116,
+      "return_share": 0.005201,
+      "risk_share": 0.00786,
+      "marginal_sharpe_per_pp": -0.003115
      },
      {
       "ticker": "AVGO",
-      "weight": 0.002285,
+      "weight": 0.002288,
       "excess_return_annual": 0.449553,
-      "sharpe_contribution": 0.00332,
-      "return_share": 0.004191,
-      "risk_share": 0.002178,
-      "marginal_sharpe_per_pp": 0.006977
+      "sharpe_contribution": 0.003325,
+      "return_share": 0.004201,
+      "risk_share": 0.002181,
+      "marginal_sharpe_per_pp": 0.006986
      },
      {
       "ticker": "IBM",
-      "weight": 0.004897,
+      "weight": 0.004903,
       "excess_return_annual": 0.203245,
-      "sharpe_contribution": 0.003216,
-      "return_share": 0.00406,
-      "risk_share": 0.00131,
-      "marginal_sharpe_per_pp": 0.004448
+      "sharpe_contribution": 0.003221,
+      "return_share": 0.00407,
+      "risk_share": 0.001312,
+      "marginal_sharpe_per_pp": 0.004452
      },
      {
       "ticker": "ONDS",
-      "weight": 0.001741,
+      "weight": 0.001743,
       "excess_return_annual": 0.512847,
-      "sharpe_contribution": 0.002885,
-      "return_share": 0.003643,
-      "risk_share": 0.002641,
-      "marginal_sharpe_per_pp": 0.004557
+      "sharpe_contribution": 0.00289,
+      "return_share": 0.003651,
+      "risk_share": 0.002643,
+      "marginal_sharpe_per_pp": 0.004576
      },
      {
       "ticker": "KRKNF",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": 0.585767,
-      "sharpe_contribution": 0.002884,
-      "return_share": 0.00364,
-      "risk_share": 0.000972,
-      "marginal_sharpe_per_pp": 0.013875
+      "sharpe_contribution": 0.002888,
+      "return_share": 0.003649,
+      "risk_share": 0.000973,
+      "marginal_sharpe_per_pp": 0.013886
      },
      {
       "ticker": "JPM",
-      "weight": 0.004462,
+      "weight": 0.004467,
       "excess_return_annual": 0.154821,
-      "sharpe_contribution": 0.002232,
-      "return_share": 0.002818,
-      "risk_share": 0.001659,
-      "marginal_sharpe_per_pp": 0.002056
+      "sharpe_contribution": 0.002236,
+      "return_share": 0.002824,
+      "risk_share": 0.001661,
+      "marginal_sharpe_per_pp": 0.002061
      },
      {
       "ticker": "IREN",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": 0.588241,
-      "sharpe_contribution": 0.001862,
-      "return_share": 0.00235,
-      "risk_share": 0.001818,
-      "marginal_sharpe_per_pp": 0.004302
-     },
-     {
-      "ticker": "HOOD",
-      "weight": 0.001197,
-      "excess_return_annual": 0.47858,
-      "sharpe_contribution": 0.001851,
-      "return_share": 0.002337,
-      "risk_share": 0.001605,
-      "marginal_sharpe_per_pp": 0.004842
+      "sharpe_contribution": 0.001865,
+      "return_share": 0.002356,
+      "risk_share": 0.00182,
+      "marginal_sharpe_per_pp": 0.004326
      },
      {
       "ticker": "NNE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": 0.50213,
-      "sharpe_contribution": 0.001589,
-      "return_share": 0.002006,
-      "risk_share": 0.001008,
-      "marginal_sharpe_per_pp": 0.008069
+      "sharpe_contribution": 0.001592,
+      "return_share": 0.002011,
+      "risk_share": 0.00101,
+      "marginal_sharpe_per_pp": 0.008081
      },
      {
       "ticker": "SCHA",
-      "weight": 0.006965,
+      "weight": 0.006973,
       "excess_return_annual": 0.054793,
-      "sharpe_contribution": 0.001233,
-      "return_share": 0.001557,
-      "risk_share": 0.00378,
-      "marginal_sharpe_per_pp": -0.002529
+      "sharpe_contribution": 0.001235,
+      "return_share": 0.00156,
+      "risk_share": 0.003785,
+      "marginal_sharpe_per_pp": -0.002525
      },
      {
       "ticker": "BULL",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": 0.348489,
-      "sharpe_contribution": 0.001103,
-      "return_share": 0.001392,
+      "sharpe_contribution": 0.001105,
+      "return_share": 0.001396,
       "risk_share": 0.00035,
-      "marginal_sharpe_per_pp": 0.008428
+      "marginal_sharpe_per_pp": 0.00844
      },
      {
       "ticker": "ORLY",
-      "weight": 0.002612,
+      "weight": 0.002615,
       "excess_return_annual": 0.12636,
-      "sharpe_contribution": 0.001066,
-      "return_share": 0.001346,
+      "sharpe_contribution": 0.001068,
+      "return_share": 0.001349,
       "risk_share": 0.00026,
-      "marginal_sharpe_per_pp": 0.003294
+      "marginal_sharpe_per_pp": 0.003296
      },
      {
       "ticker": "LUNR",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": 0.948532,
-      "sharpe_contribution": 0.001001,
-      "return_share": 0.001263,
+      "sharpe_contribution": 0.001002,
+      "return_share": 0.001266,
       "risk_share": 0.000318,
-      "marginal_sharpe_per_pp": 0.022929
+      "marginal_sharpe_per_pp": 0.022948
      },
      {
       "ticker": "RDW",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": 0.394659,
-      "sharpe_contribution": 0.000833,
-      "return_share": 0.001051,
-      "risk_share": 0.001044,
-      "marginal_sharpe_per_pp": 8.8e-05
+      "sharpe_contribution": 0.000834,
+      "return_share": 0.001054,
+      "risk_share": 0.001045,
+      "marginal_sharpe_per_pp": 0.000104
      },
      {
       "ticker": "HIMS",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": 0.470031,
-      "sharpe_contribution": 0.000826,
-      "return_share": 0.001043,
-      "risk_share": 0.000664,
-      "marginal_sharpe_per_pp": 0.005518
+      "sharpe_contribution": 0.000828,
+      "return_share": 0.001046,
+      "risk_share": 0.000665,
+      "marginal_sharpe_per_pp": 0.005536
      },
      {
       "ticker": "SMR",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": 0.167836,
-      "sharpe_contribution": 0.000767,
-      "return_share": 0.000969,
-      "risk_share": 0.001683,
-      "marginal_sharpe_per_pp": -0.003997
+      "sharpe_contribution": 0.000768,
+      "return_share": 0.000971,
+      "risk_share": 0.001684,
+      "marginal_sharpe_per_pp": -0.003984
      },
      {
       "ticker": "MSTR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": 0.402787,
-      "sharpe_contribution": 0.000708,
-      "return_share": 0.000894,
-      "risk_share": 0.000867,
-      "marginal_sharpe_per_pp": 0.000387
+      "sharpe_contribution": 0.000709,
+      "return_share": 0.000896,
+      "risk_share": 0.000868,
+      "marginal_sharpe_per_pp": 0.000413
      },
      {
       "ticker": "DE",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": 0.142121,
-      "sharpe_contribution": 0.0007,
-      "return_share": 0.000883,
-      "risk_share": 0.000457,
-      "marginal_sharpe_per_pp": 0.002214
+      "sharpe_contribution": 0.000701,
+      "return_share": 0.000885,
+      "risk_share": 0.000458,
+      "marginal_sharpe_per_pp": 0.002217
      },
      {
       "ticker": "SERV",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": 0.249331,
-      "sharpe_contribution": 0.000614,
-      "return_share": 0.000775,
-      "risk_share": 0.000774,
-      "marginal_sharpe_per_pp": 6e-06
+      "sharpe_contribution": 0.000615,
+      "return_share": 0.000777,
+      "risk_share": 0.000775,
+      "marginal_sharpe_per_pp": 2e-05
      },
      {
       "ticker": "OKLO",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": 0.51659,
-      "sharpe_contribution": 0.000545,
-      "return_share": 0.000688,
+      "sharpe_contribution": 0.000546,
+      "return_share": 0.00069,
       "risk_share": 0.000342,
-      "marginal_sharpe_per_pp": 0.008399
+      "marginal_sharpe_per_pp": 0.008414
      },
      {
       "ticker": "IWM",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.04751,
-      "sharpe_contribution": 0.000451,
-      "return_share": 0.000569,
-      "risk_share": 0.001609,
-      "marginal_sharpe_per_pp": -0.002803
+      "sharpe_contribution": 0.000452,
+      "return_share": 0.000571,
+      "risk_share": 0.001611,
+      "marginal_sharpe_per_pp": -0.002799
      },
      {
       "ticker": "LTRX",
-      "weight": 0.001088,
+      "weight": 0.00109,
       "excess_return_annual": 0.107976,
       "sharpe_contribution": 0.00038,
-      "return_share": 0.000479,
-      "risk_share": 0.001096,
-      "marginal_sharpe_per_pp": -0.00449
+      "return_share": 0.00048,
+      "risk_share": 0.001098,
+      "marginal_sharpe_per_pp": -0.004486
      },
      {
       "ticker": "ISRG",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": 0.068693,
-      "sharpe_contribution": 0.000314,
-      "return_share": 0.000396,
-      "risk_share": 0.000806,
-      "marginal_sharpe_per_pp": -0.002293
+      "sharpe_contribution": 0.000315,
+      "return_share": 0.000397,
+      "risk_share": 0.000807,
+      "marginal_sharpe_per_pp": -0.002289
      },
      {
       "ticker": "NCLH",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": 0.102814,
       "sharpe_contribution": 0.000253,
-      "return_share": 0.000319,
-      "risk_share": 0.000708,
-      "marginal_sharpe_per_pp": -0.004044
+      "return_share": 0.00032,
+      "risk_share": 0.000709,
+      "marginal_sharpe_per_pp": -0.004037
      },
      {
       "ticker": "ACHR",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": 0.152803,
       "sharpe_contribution": 0.000215,
-      "return_share": 0.000271,
+      "return_share": 0.000272,
       "risk_share": 0.000596,
-      "marginal_sharpe_per_pp": -0.005901
+      "marginal_sharpe_per_pp": -0.005887
      },
      {
       "ticker": "GME",
       "weight": 0.000109,
       "excess_return_annual": 0.241965,
       "sharpe_contribution": 8.5e-05,
-      "return_share": 0.000107,
+      "return_share": 0.000108,
       "risk_share": 8.7e-05,
-      "marginal_sharpe_per_pp": 0.001515
+      "marginal_sharpe_per_pp": 0.001526
      },
      {
       "ticker": "AMC",
@@ -1297,16 +1277,16 @@
       "sharpe_contribution": -0.0,
       "return_share": -0.0,
       "risk_share": 0.0,
-      "marginal_sharpe_per_pp": -0.020789
+      "marginal_sharpe_per_pp": -0.020784
      },
      {
       "ticker": "DIS",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": -0.013404,
       "sharpe_contribution": -2.8e-05,
       "return_share": -3.6e-05,
       "risk_share": 0.000299,
-      "marginal_sharpe_per_pp": -0.004062
+      "marginal_sharpe_per_pp": -0.004059
      },
      {
       "ticker": "SRFM",
@@ -1315,61 +1295,61 @@
       "sharpe_contribution": -5.2e-05,
       "return_share": -6.6e-05,
       "risk_share": 9.3e-05,
-      "marginal_sharpe_per_pp": -0.011573
+      "marginal_sharpe_per_pp": -0.011568
      },
      {
       "ticker": "TE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.030998,
       "sharpe_contribution": -9.8e-05,
       "return_share": -0.000124,
-      "risk_share": 0.001343,
-      "marginal_sharpe_per_pp": -0.011864
+      "risk_share": 0.001344,
+      "marginal_sharpe_per_pp": -0.011853
      },
      {
       "ticker": "FLY",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -0.107191,
       "sharpe_contribution": -0.000151,
-      "return_share": -0.00019,
+      "return_share": -0.000191,
       "risk_share": 0.000246,
-      "marginal_sharpe_per_pp": -0.007934
+      "marginal_sharpe_per_pp": -0.007935
      },
      {
       "ticker": "QS",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -0.119662,
-      "sharpe_contribution": -0.000168,
-      "return_share": -0.000212,
-      "risk_share": 0.000594,
-      "marginal_sharpe_per_pp": -0.014679
+      "sharpe_contribution": -0.000169,
+      "return_share": -0.000213,
+      "risk_share": 0.000595,
+      "marginal_sharpe_per_pp": -0.014668
      },
      {
       "ticker": "BAER",
       "weight": 0.000218,
       "excess_return_annual": -0.304686,
-      "sharpe_contribution": -0.000214,
+      "sharpe_contribution": -0.000215,
       "return_share": -0.000271,
       "risk_share": 6.8e-05,
       "marginal_sharpe_per_pp": -0.012333
      },
      {
       "ticker": "NKLR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.253056,
-      "sharpe_contribution": -0.000445,
-      "return_share": -0.000562,
+      "sharpe_contribution": -0.000446,
+      "return_share": -0.000563,
       "risk_share": 0.000241,
       "marginal_sharpe_per_pp": -0.011685
      },
      {
       "ticker": "VELO",
-      "weight": 0.002829,
+      "weight": 0.002833,
       "excess_return_annual": -0.199469,
-      "sharpe_contribution": -0.001824,
-      "return_share": -0.002302,
-      "risk_share": 0.004273,
-      "marginal_sharpe_per_pp": -0.018406
+      "sharpe_contribution": -0.001826,
+      "return_share": -0.002308,
+      "risk_share": 0.004279,
+      "marginal_sharpe_per_pp": -0.018403
      }
     ]
    }
@@ -1383,133 +1363,133 @@
     "observations": 252
    },
    "risk_metrics": {
-    "annualised_volatility": 0.31716377463459217,
-    "annualised_return": 0.020383518616310825,
-    "beta": 1.7873552882984522,
-    "sharpe": -0.046728655693986765,
-    "sortino": -0.07337536662623464,
-    "tracking_error": 0.19135916696895264,
-    "information_ratio": -0.3168678199441632,
-    "max_drawdown": -0.30214938108834033,
+    "annualised_volatility": 0.3170097285861325,
+    "annualised_return": 0.020713095053458863,
+    "beta": 1.7862360499681078,
+    "sharpe": -0.045732571876686175,
+    "sortino": -0.07183418280547811,
+    "tracking_error": 0.1912493540091889,
+    "information_ratio": -0.315361071684164,
+    "max_drawdown": -0.3022189837223038,
     "max_drawdown_days": 138,
-    "var_95_1d": -0.031322556267859174,
-    "var_99_1d": -0.04659474364532869,
-    "var_95_cornish_fisher": -0.030664389260701867,
-    "cvar_95_1d": -0.04269725567615369,
-    "downside_deviation": 0.20198381970613685,
-    "skew": 0.1950123931890545,
-    "excess_kurtosis": 2.482906377461107,
-    "up_capture": 1.8005252848030802,
-    "down_capture": 1.9471894202114206
+    "var_95_1d": -0.03127240341095879,
+    "var_99_1d": -0.04656609741241647,
+    "var_95_cornish_fisher": -0.030638775578483924,
+    "cvar_95_1d": -0.04265788542312347,
+    "downside_deviation": 0.201821328397829,
+    "skew": 0.1963138997880891,
+    "excess_kurtosis": 2.4874241762531093,
+    "up_capture": 1.7990809815566604,
+    "down_capture": 1.9452305812321982
    },
    "benchmarks": {
     "SPY": {
-     "annualised_volatility": 0.15806620281125022,
-     "annualised_return": 0.08415617939637343,
-     "beta": 1.0039840637450204,
-     "sharpe": 0.2898464341234692,
-     "sortino": 0.4026660119496865,
+     "annualised_volatility": 0.15806623951560705,
+     "annualised_return": 0.08415618568329553,
+     "beta": 1.0039840637450193,
+     "sharpe": 0.2898464035170784,
+     "sortino": 0.4026659095962951,
      "tracking_error": 0.0,
      "information_ratio": null,
-     "max_drawdown": -0.11618685442118093,
+     "max_drawdown": -0.11618685442118115,
      "max_drawdown_days": 52,
-     "var_95_1d": -0.015276062207737412,
+     "var_95_1d": -0.01527606144815335,
      "var_99_1d": -0.027529801613662405,
-     "var_95_cornish_fisher": -0.015448559093448234,
-     "cvar_95_1d": -0.02261255814687119,
-     "downside_deviation": 0.11377897284760795,
-     "skew": -0.06767218181833727,
-     "excess_kurtosis": 3.993018902818621,
+     "var_95_cornish_fisher": -0.015448564411009736,
+     "cvar_95_1d": -0.022612551448045765,
+     "downside_deviation": 0.11377901617497482,
+     "skew": -0.06767242275895005,
+     "excess_kurtosis": 3.9930139047525,
      "up_capture": 1.0,
      "down_capture": 1.0
     },
     "QQQ": {
-     "annualised_volatility": 0.24441850028757992,
-     "annualised_return": 0.12920954116028205,
-     "beta": 1.4609956370607349,
-     "sharpe": 0.3540941878370795,
-     "sortino": 0.5055141278752051,
-     "tracking_error": 0.10958695975140643,
-     "information_ratio": 0.3716887958549908,
-     "max_drawdown": -0.1990495304255434,
+     "annualised_volatility": 0.24441849234465085,
+     "annualised_return": 0.12920942621678488,
+     "beta": 1.460995301553538,
+     "sharpe": 0.35409378268088404,
+     "sortino": 0.5055132593851055,
+     "tracking_error": 0.10958691708556934,
+     "information_ratio": 0.3716879583226452,
+     "max_drawdown": -0.1990495304255433,
      "max_drawdown_days": 76,
      "var_95_1d": -0.020764985166104154,
-     "var_99_1d": -0.04123724430646722,
-     "var_95_cornish_fisher": -0.024389383029856937,
-     "cvar_95_1d": -0.03409809107936027,
-     "downside_deviation": 0.1712062345625546,
-     "skew": -0.11649462694945703,
-     "excess_kurtosis": 3.101744445559286,
-     "up_capture": 1.5075036895231138,
-     "down_capture": 1.5078332569558501
+     "var_99_1d": -0.04123728477485329,
+     "var_95_cornish_fisher": -0.024389386983910716,
+     "cvar_95_1d": -0.03409809743232512,
+     "downside_deviation": 0.17120632724203896,
+     "skew": -0.11649579935741723,
+     "excess_kurtosis": 3.1017466868266976,
+     "up_capture": 1.5075033926947026,
+     "down_capture": 1.5078330614321793
     },
     "RSP": {
-     "annualised_volatility": 0.12899951010892863,
-     "annualised_return": 0.13248143171027804,
-     "beta": 0.656374915092506,
-     "sharpe": 0.6933506800035553,
-     "sortino": 1.047170427239841,
-     "tracking_error": 0.09464141433616423,
-     "information_ratio": 0.46097126844397246,
+     "annualised_volatility": 0.1289994890571215,
+     "annualised_return": 0.13248142864470402,
+     "beta": 0.6563744195763472,
+     "sharpe": 0.6933507721591552,
+     "sortino": 1.0471711385941234,
+     "tracking_error": 0.0946414970839896,
+     "information_ratio": 0.46097077549509885,
      "max_drawdown": -0.07852283143962802,
      "max_drawdown_days": 56,
-     "var_95_1d": -0.013139692312262941,
+     "var_95_1d": -0.01313965057085068,
      "var_99_1d": -0.01869730399246411,
-     "var_95_cornish_fisher": -0.013000192743917786,
-     "cvar_95_1d": -0.0171397043052038,
-     "downside_deviation": 0.08541293348963688,
-     "skew": -0.13124169455661447,
-     "excess_kurtosis": 1.0639330623032557,
-     "up_capture": 0.6874091689020513,
-     "down_capture": 0.6067936251493193
+     "var_95_cornish_fisher": -0.013000190743768998,
+     "cvar_95_1d": -0.017139698426939767,
+     "downside_deviation": 0.0854128728814773,
+     "skew": -0.13124167384721006,
+     "excess_kurtosis": 1.0639316072447627,
+     "up_capture": 0.6874088685342968,
+     "down_capture": 0.6067933122494716
     }
    },
    "risk_decomposition": {
-    "portfolio_volatility": 0.31716377463459217,
-    "diversification_ratio": 1.3648499655112596,
-    "hhi": 0.13578162537096417,
-    "effective_n": 7.364766751524262,
+    "portfolio_volatility": 0.3170097285861324,
+    "diversification_ratio": 1.3644565484343834,
+    "hhi": 0.1361058574653468,
+    "effective_n": 7.347222365169733,
     "contributions": [
      {
       "ticker": "ASTS",
-      "weight_pct": 11.57,
-      "risk_share_pct": 31.82,
+      "weight_pct": 11.58,
+      "risk_share_pct": 31.88,
       "flag": true
      },
      {
       "ticker": "VUG",
-      "weight_pct": 30.32,
-      "risk_share_pct": 19.19,
+      "weight_pct": 30.36,
+      "risk_share_pct": 19.22,
       "flag": false
      },
      {
       "ticker": "NVDA",
-      "weight_pct": 10.35,
-      "risk_share_pct": 13.41,
+      "weight_pct": 10.36,
+      "risk_share_pct": 13.43,
       "flag": false
      },
      {
       "ticker": "VOOG",
-      "weight_pct": 9.36,
-      "risk_share_pct": 6.09,
+      "weight_pct": 9.37,
+      "risk_share_pct": 6.1,
       "flag": false
      },
      {
       "ticker": "QQQ",
-      "weight_pct": 4.46,
+      "weight_pct": 4.47,
       "risk_share_pct": 3.09,
       "flag": false
      },
      {
       "ticker": "MSFT",
-      "weight_pct": 5.59,
+      "weight_pct": 5.6,
       "risk_share_pct": 2.59,
       "flag": false
      },
      {
       "ticker": "RKLB",
       "weight_pct": 1.12,
-      "risk_share_pct": 2.49,
+      "risk_share_pct": 2.5,
       "flag": false
      },
      {
@@ -1521,7 +1501,7 @@
      {
       "ticker": "DELL",
       "weight_pct": 1.1,
-      "risk_share_pct": 1.65,
+      "risk_share_pct": 1.66,
       "flag": false
      },
      {
@@ -1568,7 +1548,7 @@
      },
      {
       "ticker": "AAPL",
-      "weight_pct": 4.86,
+      "weight_pct": 4.87,
       "risk_share_pct": 1.02,
       "flag": false
      },
@@ -1586,7 +1566,7 @@
      },
      {
       "ticker": "TSLA",
-      "weight_pct": 0.67,
+      "weight_pct": 0.68,
       "risk_share_pct": 0.66,
       "flag": false
      },
@@ -1657,12 +1637,6 @@
       "flag": false
      },
      {
-      "ticker": "HOOD",
-      "weight_pct": 0.12,
-      "risk_share_pct": 0.17,
-      "flag": false
-     },
-     {
       "ticker": "RDW",
       "weight_pct": 0.07,
       "risk_share_pct": 0.17,
@@ -1701,7 +1675,7 @@
      {
       "ticker": "FLY",
       "weight_pct": 0.04,
-      "risk_share_pct": 0.1,
+      "risk_share_pct": 0.11,
       "flag": false
      },
      {
@@ -1806,195 +1780,195 @@
     "available": true,
     "method": "additive: weight x annualised excess return / portfolio volatility",
     "observations": 252,
-    "sharpe": -0.046729,
-    "excess_return_annual": -0.014821,
-    "volatility_annual": 0.317164,
-    "identity_residual": 4.163336342344337e-17,
+    "sharpe": -0.045733,
+    "excess_return_annual": -0.014498,
+    "volatility_annual": 0.31701,
+    "identity_residual": 2.7755575615628914e-17,
     "return_shares_meaningful": false,
     "positions": [
      {
       "ticker": "AMD",
-      "weight": 0.012733,
+      "weight": 0.012748,
       "excess_return_annual": 1.158072,
-      "sharpe_contribution": 0.046491,
+      "sharpe_contribution": 0.046569,
       "return_share": null,
-      "risk_share": 0.022255,
-      "marginal_sharpe_per_pp": 0.03733
+      "risk_share": 0.022296,
+      "marginal_sharpe_per_pp": 0.037331
      },
      {
       "ticker": "DELL",
-      "weight": 0.010991,
-      "excess_return_annual": 1.298563,
-      "sharpe_contribution": 0.045002,
+      "weight": 0.011005,
+      "excess_return_annual": 1.298564,
+      "sharpe_contribution": 0.045078,
       "return_share": null,
-      "risk_share": 0.016544,
-      "marginal_sharpe_per_pp": 0.041646
+      "risk_share": 0.01657,
+      "marginal_sharpe_per_pp": 0.041652
      },
      {
       "ticker": "AAPL",
-      "weight": 0.048645,
+      "weight": 0.048703,
       "excess_return_annual": 0.1802,
-      "sharpe_contribution": 0.027638,
+      "sharpe_contribution": 0.027685,
       "return_share": null,
-      "risk_share": 0.010165,
-      "marginal_sharpe_per_pp": 0.005779
+      "risk_share": 0.010179,
+      "marginal_sharpe_per_pp": 0.00578
      },
      {
       "ticker": "AMZN",
-      "weight": 0.029383,
+      "weight": 0.029418,
       "excess_return_annual": 0.17807,
-      "sharpe_contribution": 0.016497,
+      "sharpe_contribution": 0.016525,
       "return_share": null,
-      "risk_share": 0.015962,
-      "marginal_sharpe_per_pp": 0.005868
+      "risk_share": 0.01599,
+      "marginal_sharpe_per_pp": 0.005866
      },
      {
       "ticker": "RKLB",
-      "weight": 0.011209,
+      "weight": 0.011222,
       "excess_return_annual": 0.430364,
-      "sharpe_contribution": 0.01521,
+      "sharpe_contribution": 0.015235,
       "return_share": null,
-      "risk_share": 0.024921,
-      "marginal_sharpe_per_pp": 0.014608
+      "risk_share": 0.024962,
+      "marginal_sharpe_per_pp": 0.014593
      },
      {
       "ticker": "QQQ",
-      "weight": 0.044619,
+      "weight": 0.044672,
       "excess_return_annual": 0.086547,
-      "sharpe_contribution": 0.012175,
+      "sharpe_contribution": 0.012196,
       "return_share": null,
-      "risk_share": 0.030863,
-      "marginal_sharpe_per_pp": 0.003052
+      "risk_share": 0.030914,
+      "marginal_sharpe_per_pp": 0.003047
      },
      {
       "ticker": "VOOG",
-      "weight": 0.09359,
+      "weight": 0.093702,
       "excess_return_annual": 0.030784,
-      "sharpe_contribution": 0.009084,
+      "sharpe_contribution": 0.009099,
       "return_share": null,
-      "risk_share": 0.06093,
-      "marginal_sharpe_per_pp": 0.001275
+      "risk_share": 0.061027,
+      "marginal_sharpe_per_pp": 0.001269
      },
      {
       "ticker": "NBIS",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.88502,
-      "sharpe_contribution": 0.008199,
+      "sharpe_contribution": 0.008213,
       "return_share": null,
-      "risk_share": 0.007163,
-      "marginal_sharpe_per_pp": 0.029043
+      "risk_share": 0.007175,
+      "marginal_sharpe_per_pp": 0.029033
      },
      {
       "ticker": "PLTR",
-      "weight": 0.013168,
+      "weight": 0.013184,
       "excess_return_annual": 0.186982,
-      "sharpe_contribution": 0.007763,
+      "sharpe_contribution": 0.007776,
       "return_share": null,
-      "risk_share": 0.0135,
-      "marginal_sharpe_per_pp": 0.006375
+      "risk_share": 0.013508,
+      "marginal_sharpe_per_pp": 0.006367
      },
      {
       "ticker": "QQQM",
-      "weight": 0.018174,
+      "weight": 0.018196,
       "excess_return_annual": 0.086207,
-      "sharpe_contribution": 0.00494,
+      "sharpe_contribution": 0.004948,
       "return_share": null,
-      "risk_share": 0.012386,
-      "marginal_sharpe_per_pp": 0.003037
+      "risk_share": 0.012406,
+      "marginal_sharpe_per_pp": 0.003031
      },
      {
       "ticker": "META",
-      "weight": 0.010665,
+      "weight": 0.010678,
       "excess_return_annual": 0.130679,
-      "sharpe_contribution": 0.004394,
+      "sharpe_contribution": 0.004402,
       "return_share": null,
-      "risk_share": 0.006328,
-      "marginal_sharpe_per_pp": 0.004398
+      "risk_share": 0.006336,
+      "marginal_sharpe_per_pp": 0.004394
      },
      {
       "ticker": "TQQQ",
-      "weight": 0.005115,
+      "weight": 0.005121,
       "excess_return_annual": 0.215767,
-      "sharpe_contribution": 0.00348,
+      "sharpe_contribution": 0.003485,
       "return_share": null,
-      "risk_share": 0.010383,
-      "marginal_sharpe_per_pp": 0.007752
+      "risk_share": 0.0104,
+      "marginal_sharpe_per_pp": 0.007735
      },
      {
       "ticker": "SCHA",
-      "weight": 0.006965,
+      "weight": 0.006973,
       "excess_return_annual": 0.08378,
-      "sharpe_contribution": 0.00184,
+      "sharpe_contribution": 0.001843,
       "return_share": null,
-      "risk_share": 0.003221,
-      "marginal_sharpe_per_pp": 0.002858
+      "risk_share": 0.003225,
+      "marginal_sharpe_per_pp": 0.002854
      },
      {
       "ticker": "IUSG",
-      "weight": 0.016324,
+      "weight": 0.016343,
       "excess_return_annual": 0.033901,
-      "sharpe_contribution": 0.001745,
+      "sharpe_contribution": 0.001748,
       "return_share": null,
-      "risk_share": 0.010423,
-      "marginal_sharpe_per_pp": 0.001367
+      "risk_share": 0.010439,
+      "marginal_sharpe_per_pp": 0.001362
      },
      {
       "ticker": "AVGO",
-      "weight": 0.002285,
+      "weight": 0.002288,
       "excess_return_annual": 0.228179,
-      "sharpe_contribution": 0.001644,
+      "sharpe_contribution": 0.001647,
       "return_share": null,
-      "risk_share": 0.002306,
-      "marginal_sharpe_per_pp": 0.007666
+      "risk_share": 0.00231,
+      "marginal_sharpe_per_pp": 0.00766
      },
      {
       "ticker": "DE",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": 0.267383,
-      "sharpe_contribution": 0.001284,
+      "sharpe_contribution": 0.001287,
       "return_share": null,
       "risk_share": 0.000335,
-      "marginal_sharpe_per_pp": 0.008533
+      "marginal_sharpe_per_pp": 0.008535
      },
      {
       "ticker": "RDW",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": 0.55619,
-      "sharpe_contribution": 0.001145,
+      "sharpe_contribution": 0.001147,
       "return_share": null,
-      "risk_share": 0.00174,
-      "marginal_sharpe_per_pp": 0.018781
+      "risk_share": 0.001743,
+      "marginal_sharpe_per_pp": 0.018764
      },
      {
       "ticker": "FLY",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": 0.520842,
-      "sharpe_contribution": 0.000715,
+      "sharpe_contribution": 0.000716,
       "return_share": null,
-      "risk_share": 0.00105,
-      "marginal_sharpe_per_pp": 0.017549
+      "risk_share": 0.001052,
+      "marginal_sharpe_per_pp": 0.017534
      },
      {
       "ticker": "LUNR",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": 0.478441,
-      "sharpe_contribution": 0.000492,
+      "sharpe_contribution": 0.000493,
       "return_share": null,
-      "risk_share": 0.000824,
-      "marginal_sharpe_per_pp": 0.016264
+      "risk_share": 0.000825,
+      "marginal_sharpe_per_pp": 0.016247
      },
      {
       "ticker": "IWM",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.05266,
-      "sharpe_contribution": 0.000488,
+      "sharpe_contribution": 0.000489,
       "return_share": null,
-      "risk_share": 0.001359,
-      "marginal_sharpe_per_pp": 0.001877
+      "risk_share": 0.001361,
+      "marginal_sharpe_per_pp": 0.001873
      },
      {
       "ticker": "DIS",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": 0.139355,
       "sharpe_contribution": 0.000287,
       "return_share": null,
@@ -2003,21 +1977,21 @@
      },
      {
       "ticker": "IBM",
-      "weight": 0.004897,
+      "weight": 0.004903,
       "excess_return_annual": 0.009518,
       "sharpe_contribution": 0.000147,
       "return_share": null,
       "risk_share": 0.001393,
-      "marginal_sharpe_per_pp": 0.000433
+      "marginal_sharpe_per_pp": 0.00043
      },
      {
       "ticker": "VELO",
-      "weight": 0.002829,
+      "weight": 0.002833,
       "excess_return_annual": 0.011631,
       "sharpe_contribution": 0.000104,
       "return_share": null,
-      "risk_share": 0.007359,
-      "marginal_sharpe_per_pp": 0.001582
+      "risk_share": 0.007374,
+      "marginal_sharpe_per_pp": 0.001557
      },
      {
       "ticker": "GME",
@@ -2026,7 +2000,7 @@
       "sharpe_contribution": 3e-06,
       "return_share": null,
       "risk_share": 1.9e-05,
-      "marginal_sharpe_per_pp": 0.000371
+      "marginal_sharpe_per_pp": 0.000369
      },
      {
       "ticker": "AMC",
@@ -2035,277 +2009,268 @@
       "sharpe_contribution": 0.0,
       "return_share": null,
       "risk_share": 0.0,
-      "marginal_sharpe_per_pp": 0.031168
+      "marginal_sharpe_per_pp": 0.031176
      },
      {
       "ticker": "NCLH",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": -0.047292,
       "sharpe_contribution": -0.000114,
       "return_share": null,
-      "risk_share": 0.000514,
-      "marginal_sharpe_per_pp": -0.001176
+      "risk_share": 0.000515,
+      "marginal_sharpe_per_pp": -0.001183
      },
      {
       "ticker": "SRFM",
       "weight": 0.000109,
       "excess_return_annual": -0.916519,
-      "sharpe_contribution": -0.000314,
+      "sharpe_contribution": -0.000315,
       "return_share": null,
       "risk_share": 0.000196,
-      "marginal_sharpe_per_pp": -0.028058
+      "marginal_sharpe_per_pp": -0.02809
      },
      {
       "ticker": "LTRX",
-      "weight": 0.001088,
+      "weight": 0.00109,
       "excess_return_annual": -0.125709,
-      "sharpe_contribution": -0.000431,
+      "sharpe_contribution": -0.000432,
       "return_share": null,
-      "risk_share": 0.001817,
-      "marginal_sharpe_per_pp": -0.003183
+      "risk_share": 0.00182,
+      "marginal_sharpe_per_pp": -0.003202
      },
      {
       "ticker": "JPM",
-      "weight": 0.004462,
+      "weight": 0.004467,
       "excess_return_annual": -0.037558,
-      "sharpe_contribution": -0.000528,
+      "sharpe_contribution": -0.000529,
       "return_share": null,
-      "risk_share": 0.001288,
-      "marginal_sharpe_per_pp": -0.001049
+      "risk_share": 0.001289,
+      "marginal_sharpe_per_pp": -0.001053
      },
      {
       "ticker": "ORLY",
-      "weight": 0.002612,
+      "weight": 0.002615,
       "excess_return_annual": -0.065005,
-      "sharpe_contribution": -0.000535,
+      "sharpe_contribution": -0.000536,
       "return_share": null,
-      "risk_share": -7.8e-05,
+      "risk_share": -7.9e-05,
       "marginal_sharpe_per_pp": -0.002064
      },
      {
       "ticker": "NKLR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.553204,
-      "sharpe_contribution": -0.000949,
+      "sharpe_contribution": -0.000951,
       "return_share": null,
-      "risk_share": 0.000889,
-      "marginal_sharpe_per_pp": -0.016679
+      "risk_share": 0.00089,
+      "marginal_sharpe_per_pp": -0.016703
      },
      {
       "ticker": "OKLO",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": -1.03064,
-      "sharpe_contribution": -0.001061,
+      "sharpe_contribution": -0.001063,
       "return_share": null,
-      "risk_share": 0.000663,
-      "marginal_sharpe_per_pp": -0.031546
+      "risk_share": 0.000664,
+      "marginal_sharpe_per_pp": -0.031582
      },
      {
       "ticker": "BAER",
       "weight": 0.000218,
       "excess_return_annual": -1.547966,
-      "sharpe_contribution": -0.001062,
+      "sharpe_contribution": -0.001064,
       "return_share": null,
       "risk_share": 0.000181,
-      "marginal_sharpe_per_pp": -0.048419
-     },
-     {
-      "ticker": "HOOD",
-      "weight": 0.001197,
-      "excess_return_annual": -0.284296,
-      "sharpe_contribution": -0.001073,
-      "return_share": null,
-      "risk_share": 0.001684,
-      "marginal_sharpe_per_pp": -0.008306
+      "marginal_sharpe_per_pp": -0.048451
      },
      {
       "ticker": "ONDS",
-      "weight": 0.001741,
+      "weight": 0.001743,
       "excess_return_annual": -0.20656,
-      "sharpe_contribution": -0.001134,
+      "sharpe_contribution": -0.001136,
       "return_share": null,
-      "risk_share": 0.003522,
-      "marginal_sharpe_per_pp": -0.005567
+      "risk_share": 0.003527,
+      "marginal_sharpe_per_pp": -0.005591
      },
      {
       "ticker": "HIMS",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.662791,
-      "sharpe_contribution": -0.001137,
+      "sharpe_contribution": -0.001139,
       "return_share": null,
       "risk_share": 0.00073,
-      "marginal_sharpe_per_pp": -0.020271
+      "marginal_sharpe_per_pp": -0.020294
      },
      {
       "ticker": "ACHR",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -0.847951,
-      "sharpe_contribution": -0.001164,
+      "sharpe_contribution": -0.001166,
       "return_share": null,
-      "risk_share": 0.00061,
-      "marginal_sharpe_per_pp": -0.02608
+      "risk_share": 0.000611,
+      "marginal_sharpe_per_pp": -0.026107
      },
      {
       "ticker": "ISRG",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": -0.269912,
-      "sharpe_contribution": -0.001204,
+      "sharpe_contribution": -0.001206,
       "return_share": null,
       "risk_share": 0.000334,
-      "marginal_sharpe_per_pp": -0.0084
+      "marginal_sharpe_per_pp": -0.008406
      },
      {
       "ticker": "MSTR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.716529,
-      "sharpe_contribution": -0.001229,
+      "sharpe_contribution": -0.001231,
       "return_share": null,
       "risk_share": 0.000788,
-      "marginal_sharpe_per_pp": -0.021915
+      "marginal_sharpe_per_pp": -0.021941
      },
      {
       "ticker": "IREN",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.426882,
-      "sharpe_contribution": -0.001318,
+      "sharpe_contribution": -0.00132,
       "return_share": null,
-      "risk_share": 0.002391,
-      "marginal_sharpe_per_pp": -0.012319
+      "risk_share": 0.002395,
+      "marginal_sharpe_per_pp": -0.012349
      },
      {
       "ticker": "QS",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -1.20167,
-      "sharpe_contribution": -0.001649,
+      "sharpe_contribution": -0.001652,
       "return_share": null,
-      "risk_share": 0.00061,
-      "marginal_sharpe_per_pp": -0.037233
+      "risk_share": 0.000611,
+      "marginal_sharpe_per_pp": -0.037265
      },
      {
       "ticker": "BULL",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.569289,
-      "sharpe_contribution": -0.001758,
+      "sharpe_contribution": -0.001761,
       "return_share": null,
-      "risk_share": 0.001072,
-      "marginal_sharpe_per_pp": -0.017438
+      "risk_share": 0.001071,
+      "marginal_sharpe_per_pp": -0.017459
      },
      {
       "ticker": "KRKNF",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": -0.402506,
-      "sharpe_contribution": -0.001934,
+      "sharpe_contribution": -0.001937,
       "return_share": null,
-      "risk_share": 0.001881,
-      "marginal_sharpe_per_pp": -0.012114
+      "risk_share": 0.001884,
+      "marginal_sharpe_per_pp": -0.012132
      },
      {
       "ticker": "GS",
-      "weight": 0.023289,
+      "weight": 0.023317,
       "excess_return_annual": -0.033355,
-      "sharpe_contribution": -0.002449,
+      "sharpe_contribution": -0.002453,
       "return_share": null,
-      "risk_share": 0.01643,
-      "marginal_sharpe_per_pp": -0.000722
+      "risk_share": 0.016449,
+      "marginal_sharpe_per_pp": -0.00073
      },
      {
       "ticker": "SERV",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": -1.217623,
-      "sharpe_contribution": -0.002925,
+      "sharpe_contribution": -0.002929,
       "return_share": null,
-      "risk_share": 0.001425,
-      "marginal_sharpe_per_pp": -0.037517
+      "risk_share": 0.001426,
+      "marginal_sharpe_per_pp": -0.037554
      },
      {
       "ticker": "QBTS",
-      "weight": 0.002068,
+      "weight": 0.00207,
       "excess_return_annual": -0.518416,
-      "sharpe_contribution": -0.00338,
+      "sharpe_contribution": -0.003385,
       "return_share": null,
-      "risk_share": 0.004573,
-      "marginal_sharpe_per_pp": -0.015312
+      "risk_share": 0.004578,
+      "marginal_sharpe_per_pp": -0.015342
      },
      {
       "ticker": "NNE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -1.135746,
-      "sharpe_contribution": -0.003507,
+      "sharpe_contribution": -0.003513,
       "return_share": null,
-      "risk_share": 0.002042,
-      "marginal_sharpe_per_pp": -0.034835
+      "risk_share": 0.002045,
+      "marginal_sharpe_per_pp": -0.034873
      },
      {
       "ticker": "TE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -1.186176,
-      "sharpe_contribution": -0.003663,
+      "sharpe_contribution": -0.003669,
       "return_share": null,
-      "risk_share": 0.001996,
-      "marginal_sharpe_per_pp": -0.036447
+      "risk_share": 0.001999,
+      "marginal_sharpe_per_pp": -0.036485
      },
      {
       "ticker": "TSLA",
-      "weight": 0.006747,
+      "weight": 0.006755,
       "excess_return_annual": -0.181182,
-      "sharpe_contribution": -0.003854,
+      "sharpe_contribution": -0.003861,
       "return_share": null,
-      "risk_share": 0.006599,
-      "marginal_sharpe_per_pp": -0.005256
+      "risk_share": 0.006608,
+      "marginal_sharpe_per_pp": -0.005268
      },
      {
       "ticker": "VUG",
-      "weight": 0.303189,
+      "weight": 0.303552,
       "excess_return_annual": -0.004429,
-      "sharpe_contribution": -0.004234,
+      "sharpe_contribution": -0.004241,
       "return_share": null,
-      "risk_share": 0.191862,
-      "marginal_sharpe_per_pp": 0.000156
+      "risk_share": 0.192157,
+      "marginal_sharpe_per_pp": 0.00015
      },
      {
       "ticker": "GOOGL",
-      "weight": 0.024377,
-      "excess_return_annual": -0.061964,
-      "sharpe_contribution": -0.004762,
+      "weight": 0.024406,
+      "excess_return_annual": -0.061963,
+      "sharpe_contribution": -0.00477,
       "return_share": null,
-      "risk_share": 0.013458,
-      "marginal_sharpe_per_pp": -0.001696
+      "risk_share": 0.01348,
+      "marginal_sharpe_per_pp": -0.001702
      },
      {
       "ticker": "SMR",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": -1.448871,
-      "sharpe_contribution": -0.006463,
+      "sharpe_contribution": -0.006474,
       "return_share": null,
-      "risk_share": 0.002779,
-      "marginal_sharpe_per_pp": -0.044764
+      "risk_share": 0.002782,
+      "marginal_sharpe_per_pp": -0.044806
      },
      {
       "ticker": "MSFT",
-      "weight": 0.055936,
+      "weight": 0.056003,
       "excess_return_annual": -0.047741,
-      "sharpe_contribution": -0.00842,
+      "sharpe_contribution": -0.008434,
       "return_share": null,
-      "risk_share": 0.025895,
-      "marginal_sharpe_per_pp": -0.001289
+      "risk_share": 0.025926,
+      "marginal_sharpe_per_pp": -0.001294
      },
      {
       "ticker": "NVDA",
-      "weight": 0.103493,
+      "weight": 0.103617,
       "excess_return_annual": -0.142885,
-      "sharpe_contribution": -0.046625,
+      "sharpe_contribution": -0.046703,
       "return_share": null,
-      "risk_share": 0.134116,
-      "marginal_sharpe_per_pp": -0.0039
+      "risk_share": 0.134347,
+      "marginal_sharpe_per_pp": -0.003914
      },
      {
       "ticker": "ASTS",
-      "weight": 0.115682,
+      "weight": 0.11582,
       "excess_return_annual": -0.407467,
-      "sharpe_contribution": -0.148619,
+      "sharpe_contribution": -0.148869,
       "return_share": null,
-      "risk_share": 0.3182,
-      "marginal_sharpe_per_pp": -0.011562
+      "risk_share": 0.318832,
+      "marginal_sharpe_per_pp": -0.011595
      }
     ]
    }
@@ -2319,139 +2284,139 @@
     "observations": 242
    },
    "risk_metrics": {
-    "annualised_volatility": 0.31792289149262515,
-    "annualised_return": -0.005883375351172226,
-    "beta": 1.7741756756966476,
-    "sharpe": -0.12864969021559614,
-    "sortino": -0.20022918734255915,
-    "tracking_error": 0.1902568488812241,
-    "information_ratio": -0.4315513894890678,
-    "max_drawdown": -0.3021493810883398,
+    "annualised_volatility": 0.31776028472431206,
+    "annualised_return": -0.005645956540318076,
+    "beta": 1.773033364705794,
+    "sharpe": -0.1279640456924948,
+    "sortino": -0.19922272430687651,
+    "tracking_error": 0.19013818994719156,
+    "information_ratio": -0.43056486075518857,
+    "max_drawdown": -0.30221898372230316,
     "max_drawdown_days": 138,
-    "var_95_1d": -0.031537176216910816,
-    "var_99_1d": -0.04778714286209201,
-    "var_95_cornish_fisher": -0.030783616632317743,
-    "cvar_95_1d": -0.04269725567615369,
-    "downside_deviation": 0.2042693277928481,
-    "skew": 0.19749598263054902,
-    "excess_kurtosis": 2.590305737390801,
-    "up_capture": 1.7754445834015238,
-    "down_capture": 1.9385688986766862
+    "var_95_1d": -0.03145973958252719,
+    "var_99_1d": -0.0477609032916866,
+    "var_95_cornish_fisher": -0.030756889353104222,
+    "cvar_95_1d": -0.04265788542312347,
+    "downside_deviation": 0.20410267822202707,
+    "skew": 0.19886293275759012,
+    "excess_kurtosis": 2.5954195802281803,
+    "up_capture": 1.7739002965810953,
+    "down_capture": 1.9366127797023116
    },
    "benchmarks": {
     "SPY": {
-     "annualised_volatility": 0.16001833262033083,
-     "annualised_return": 0.0791712722926925,
-     "beta": 1.0041493775933603,
-     "sharpe": 0.2575012832391916,
-     "sortino": 0.3577694366481698,
+     "annualised_volatility": 0.16001836826153437,
+     "annualised_return": 0.0791712784352192,
+     "beta": 1.0041493775933608,
+     "sharpe": 0.2575012614663625,
+     "sortino": 0.3577693795644985,
      "tracking_error": 0.0,
      "information_ratio": null,
-     "max_drawdown": -0.11618685442118049,
+     "max_drawdown": -0.1161868544211806,
      "max_drawdown_days": 52,
-     "var_95_1d": -0.015377319294432862,
+     "var_95_1d": -0.015377319225379766,
      "var_99_1d": -0.02788091018538036,
-     "var_95_cornish_fisher": -0.015653222141804014,
-     "cvar_95_1d": -0.02261255814687119,
-     "downside_deviation": 0.11517173288352149,
-     "skew": -0.059955312470209465,
-     "excess_kurtosis": 3.9263120751648484,
+     "var_95_cornish_fisher": -0.01565322701977602,
+     "cvar_95_1d": -0.022612551448045765,
+     "downside_deviation": 0.11517176717384678,
+     "skew": -0.05995545194773149,
+     "excess_kurtosis": 3.9263073972218425,
      "up_capture": 1.0,
      "down_capture": 1.0
     },
     "QQQ": {
-     "annualised_volatility": 0.24760605303403363,
-     "annualised_return": 0.12794338307572817,
-     "beta": 1.4615727501959803,
-     "sharpe": 0.34500256893256265,
-     "sortino": 0.4940713703095879,
-     "tracking_error": 0.11123958918690621,
-     "information_ratio": 0.3975185337493846,
+     "annualised_volatility": 0.24760604438980535,
+     "annualised_return": 0.12794338110819514,
+     "beta": 1.4615724051607453,
+     "sharpe": 0.34500257392873346,
+     "sortino": 0.4940711050127093,
+     "tracking_error": 0.11123955105997113,
+     "information_ratio": 0.39751860312544135,
      "max_drawdown": -0.19904953042554352,
      "max_drawdown_days": 76,
      "var_95_1d": -0.02120333214897575,
-     "var_99_1d": -0.04256346242396026,
-     "var_95_cornish_fisher": -0.024726500020115266,
-     "cvar_95_1d": -0.03409809107936027,
-     "downside_deviation": 0.17289956373401344,
-     "skew": -0.1127605927481285,
-     "excess_kurtosis": 3.0234380662307174,
-     "up_capture": 1.5149153180233863,
-     "down_capture": 1.5091611719291487
+     "var_99_1d": -0.042563511151200634,
+     "var_95_cornish_fisher": -0.02472650374117106,
+     "cvar_95_1d": -0.03409809743232512,
+     "downside_deviation": 0.1728996530420407,
+     "skew": -0.11276180950898441,
+     "excess_kurtosis": 3.023440362602977,
+     "up_capture": 1.514915123381459,
+     "down_capture": 1.5091609727258604
     },
     "RSP": {
-     "annualised_volatility": 0.13093502233582122,
-     "annualised_return": 0.13801624132091517,
-     "beta": 0.6591077285852142,
-     "sharpe": 0.7203556095144102,
-     "sortino": 1.0925900913226618,
-     "tracking_error": 0.09557864309059141,
-     "information_ratio": 0.5557188312417145,
-     "max_drawdown": -0.07852283143962813,
+     "annualised_volatility": 0.1309349970752451,
+     "annualised_return": 0.138016142050718,
+     "beta": 0.6591071757235304,
+     "sharpe": 0.7203550819311149,
+     "sortino": 1.0925898996185839,
+     "tracking_error": 0.09557873732417513,
+     "information_ratio": 0.5557173106451982,
+     "max_drawdown": -0.07852283143962768,
      "max_drawdown_days": 56,
-     "var_95_1d": -0.013158105386466412,
+     "var_95_1d": -0.01315810159179257,
      "var_99_1d": -0.01891326720314317,
-     "var_95_cornish_fisher": -0.01320500915609156,
-     "cvar_95_1d": -0.0171397043052038,
-     "downside_deviation": 0.08632677393890903,
-     "skew": -0.13477078780334295,
-     "excess_kurtosis": 0.9822358204326928,
-     "up_capture": 0.6948953469129183,
-     "down_capture": 0.6066716101207292
+     "var_95_cornish_fisher": -0.01320500690631554,
+     "cvar_95_1d": -0.017139698426939767,
+     "downside_deviation": 0.08632670920600206,
+     "skew": -0.13477073199694908,
+     "excess_kurtosis": 0.98223474333294,
+     "up_capture": 0.6948951227765201,
+     "down_capture": 0.6066714807535198
     }
    },
    "risk_decomposition": {
-    "portfolio_volatility": 0.3179228914926252,
-    "diversification_ratio": 1.36781696578208,
-    "hhi": 0.13578162537096417,
-    "effective_n": 7.364766751524262,
+    "portfolio_volatility": 0.31776028472431206,
+    "diversification_ratio": 1.3674251763872742,
+    "hhi": 0.1361058574653468,
+    "effective_n": 7.347222365169733,
     "contributions": [
      {
       "ticker": "ASTS",
-      "weight_pct": 11.57,
-      "risk_share_pct": 31.19,
+      "weight_pct": 11.58,
+      "risk_share_pct": 31.25,
       "flag": true
      },
      {
       "ticker": "VUG",
-      "weight_pct": 30.32,
-      "risk_share_pct": 19.4,
+      "weight_pct": 30.36,
+      "risk_share_pct": 19.44,
       "flag": false
      },
      {
       "ticker": "NVDA",
-      "weight_pct": 10.35,
-      "risk_share_pct": 13.53,
+      "weight_pct": 10.36,
+      "risk_share_pct": 13.55,
       "flag": false
      },
      {
       "ticker": "VOOG",
-      "weight_pct": 9.36,
-      "risk_share_pct": 6.16,
+      "weight_pct": 9.37,
+      "risk_share_pct": 6.17,
       "flag": false
      },
      {
       "ticker": "QQQ",
-      "weight_pct": 4.46,
+      "weight_pct": 4.47,
       "risk_share_pct": 3.13,
       "flag": false
      },
      {
       "ticker": "MSFT",
-      "weight_pct": 5.59,
+      "weight_pct": 5.6,
       "risk_share_pct": 2.65,
       "flag": false
      },
      {
       "ticker": "RKLB",
       "weight_pct": 1.12,
-      "risk_share_pct": 2.43,
+      "risk_share_pct": 2.44,
       "flag": false
      },
      {
       "ticker": "AMD",
       "weight_pct": 1.27,
-      "risk_share_pct": 2.25,
+      "risk_share_pct": 2.26,
       "flag": false
      },
      {
@@ -2481,7 +2446,7 @@
      {
       "ticker": "PLTR",
       "weight_pct": 1.32,
-      "risk_share_pct": 1.33,
+      "risk_share_pct": 1.34,
       "flag": false
      },
      {
@@ -2493,7 +2458,7 @@
      {
       "ticker": "IUSG",
       "weight_pct": 1.63,
-      "risk_share_pct": 1.05,
+      "risk_share_pct": 1.06,
       "flag": false
      },
      {
@@ -2504,26 +2469,26 @@
      },
      {
       "ticker": "AAPL",
-      "weight_pct": 4.86,
+      "weight_pct": 4.87,
       "risk_share_pct": 1.04,
       "flag": false
      },
      {
       "ticker": "VELO",
       "weight_pct": 0.28,
-      "risk_share_pct": 0.72,
+      "risk_share_pct": 0.73,
       "flag": false
      },
      {
       "ticker": "NBIS",
       "weight_pct": 0.29,
-      "risk_share_pct": 0.71,
+      "risk_share_pct": 0.72,
       "flag": false
      },
      {
       "ticker": "TSLA",
-      "weight_pct": 0.67,
-      "risk_share_pct": 0.66,
+      "weight_pct": 0.68,
+      "risk_share_pct": 0.67,
       "flag": false
      },
      {
@@ -2590,12 +2555,6 @@
       "ticker": "LTRX",
       "weight_pct": 0.11,
       "risk_share_pct": 0.18,
-      "flag": false
-     },
-     {
-      "ticker": "HOOD",
-      "weight_pct": 0.12,
-      "risk_share_pct": 0.17,
       "flag": false
      },
      {
@@ -2742,200 +2701,200 @@
     "available": true,
     "method": "additive: weight x annualised excess return / portfolio volatility",
     "observations": 242,
-    "sharpe": -0.12865,
-    "excess_return_annual": -0.040901,
-    "volatility_annual": 0.317923,
-    "identity_residual": 5.551115123125783e-17,
+    "sharpe": -0.127964,
+    "excess_return_annual": -0.040662,
+    "volatility_annual": 0.31776,
+    "identity_residual": 8.326672684688674e-17,
     "return_shares_meaningful": false,
     "positions": [
      {
       "ticker": "DELL",
-      "weight": 0.010991,
+      "weight": 0.011005,
       "excess_return_annual": 1.414263,
-      "sharpe_contribution": 0.048895,
+      "sharpe_contribution": 0.048978,
       "return_share": null,
-      "risk_share": 0.016977,
-      "marginal_sharpe_per_pp": 0.046471
+      "risk_share": 0.017004,
+      "marginal_sharpe_per_pp": 0.046485
      },
      {
       "ticker": "AMD",
-      "weight": 0.012733,
+      "weight": 0.012748,
       "excess_return_annual": 1.179258,
-      "sharpe_contribution": 0.047229,
+      "sharpe_contribution": 0.047309,
       "return_share": null,
-      "risk_share": 0.022527,
-      "marginal_sharpe_per_pp": 0.039369
+      "risk_share": 0.02257,
+      "marginal_sharpe_per_pp": 0.039377
      },
      {
       "ticker": "AAPL",
-      "weight": 0.048645,
-      "excess_return_annual": 0.199408,
-      "sharpe_contribution": 0.030511,
+      "weight": 0.048703,
+      "excess_return_annual": 0.199409,
+      "sharpe_contribution": 0.030564,
       "return_share": null,
-      "risk_share": 0.010395,
-      "marginal_sharpe_per_pp": 0.006547
+      "risk_share": 0.01041,
+      "marginal_sharpe_per_pp": 0.006549
      },
      {
       "ticker": "AMZN",
-      "weight": 0.029383,
+      "weight": 0.029418,
       "excess_return_annual": 0.14841,
-      "sharpe_contribution": 0.013716,
+      "sharpe_contribution": 0.01374,
       "return_share": null,
-      "risk_share": 0.01622,
-      "marginal_sharpe_per_pp": 0.005378
+      "risk_share": 0.016249,
+      "marginal_sharpe_per_pp": 0.005377
      },
      {
       "ticker": "QQQ",
-      "weight": 0.044619,
+      "weight": 0.044672,
       "excess_return_annual": 0.085425,
-      "sharpe_contribution": 0.011989,
+      "sharpe_contribution": 0.012009,
       "return_share": null,
-      "risk_share": 0.031286,
-      "marginal_sharpe_per_pp": 0.003589
+      "risk_share": 0.031339,
+      "marginal_sharpe_per_pp": 0.003586
      },
      {
       "ticker": "PLTR",
-      "weight": 0.013168,
+      "weight": 0.013184,
       "excess_return_annual": 0.248412,
-      "sharpe_contribution": 0.010289,
+      "sharpe_contribution": 0.010306,
       "return_share": null,
-      "risk_share": 0.013349,
-      "marginal_sharpe_per_pp": 0.009118
+      "risk_share": 0.013357,
+      "marginal_sharpe_per_pp": 0.009114
      },
      {
       "ticker": "NBIS",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.87219,
-      "sharpe_contribution": 0.008061,
+      "sharpe_contribution": 0.008075,
       "return_share": null,
-      "risk_share": 0.007147,
-      "marginal_sharpe_per_pp": 0.030563
+      "risk_share": 0.007159,
+      "marginal_sharpe_per_pp": 0.030562
      },
      {
       "ticker": "VOOG",
-      "weight": 0.09359,
+      "weight": 0.093702,
       "excess_return_annual": 0.022863,
-      "sharpe_contribution": 0.00673,
+      "sharpe_contribution": 0.006742,
       "return_share": null,
-      "risk_share": 0.061644,
-      "marginal_sharpe_per_pp": 0.001566
+      "risk_share": 0.061743,
+      "marginal_sharpe_per_pp": 0.001563
      },
      {
       "ticker": "RKLB",
-      "weight": 0.011209,
+      "weight": 0.011222,
       "excess_return_annual": 0.181451,
-      "sharpe_contribution": 0.006397,
+      "sharpe_contribution": 0.006408,
       "return_share": null,
-      "risk_share": 0.024343,
-      "marginal_sharpe_per_pp": 0.008501
+      "risk_share": 0.024385,
+      "marginal_sharpe_per_pp": 0.008491
      },
      {
       "ticker": "QQQM",
-      "weight": 0.018174,
+      "weight": 0.018196,
       "excess_return_annual": 0.085018,
-      "sharpe_contribution": 0.00486,
+      "sharpe_contribution": 0.004868,
       "return_share": null,
-      "risk_share": 0.01255,
-      "marginal_sharpe_per_pp": 0.003563
+      "risk_share": 0.012572,
+      "marginal_sharpe_per_pp": 0.00356
      },
      {
       "ticker": "META",
-      "weight": 0.010665,
+      "weight": 0.010678,
       "excess_return_annual": 0.132315,
-      "sharpe_contribution": 0.004439,
+      "sharpe_contribution": 0.004446,
       "return_share": null,
-      "risk_share": 0.006464,
-      "marginal_sharpe_per_pp": 0.004942
+      "risk_share": 0.006473,
+      "marginal_sharpe_per_pp": 0.00494
      },
      {
       "ticker": "TQQQ",
-      "weight": 0.005115,
+      "weight": 0.005121,
       "excess_return_annual": 0.212659,
-      "sharpe_contribution": 0.003421,
+      "sharpe_contribution": 0.003427,
       "return_share": null,
-      "risk_share": 0.010519,
-      "marginal_sharpe_per_pp": 0.009335
+      "risk_share": 0.010537,
+      "marginal_sharpe_per_pp": 0.009325
      },
      {
       "ticker": "SCHA",
-      "weight": 0.006965,
+      "weight": 0.006973,
       "excess_return_annual": 0.099006,
-      "sharpe_contribution": 0.002169,
+      "sharpe_contribution": 0.002173,
       "return_share": null,
-      "risk_share": 0.003275,
-      "marginal_sharpe_per_pp": 0.003719
+      "risk_share": 0.00328,
+      "marginal_sharpe_per_pp": 0.003718
      },
      {
       "ticker": "AVGO",
-      "weight": 0.002285,
+      "weight": 0.002288,
       "excess_return_annual": 0.22046,
-      "sharpe_contribution": 0.001585,
+      "sharpe_contribution": 0.001587,
       "return_share": null,
-      "risk_share": 0.002319,
-      "marginal_sharpe_per_pp": 0.00824
+      "risk_share": 0.002323,
+      "marginal_sharpe_per_pp": 0.008237
      },
      {
       "ticker": "DE",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": 0.319578,
-      "sharpe_contribution": 0.001531,
+      "sharpe_contribution": 0.001534,
       "return_share": null,
-      "risk_share": 0.000355,
-      "marginal_sharpe_per_pp": 0.010352
+      "risk_share": 0.000356,
+      "marginal_sharpe_per_pp": 0.010355
      },
      {
       "ticker": "IUSG",
-      "weight": 0.016324,
-      "excess_return_annual": 0.026823,
-      "sharpe_contribution": 0.001377,
+      "weight": 0.016343,
+      "excess_return_annual": 0.026824,
+      "sharpe_contribution": 0.00138,
       "return_share": null,
-      "risk_share": 0.010537,
-      "marginal_sharpe_per_pp": 0.001674
+      "risk_share": 0.010554,
+      "marginal_sharpe_per_pp": 0.001671
      },
      {
       "ticker": "RDW",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": 0.400335,
-      "sharpe_contribution": 0.000822,
+      "sharpe_contribution": 0.000824,
       "return_share": null,
-      "risk_share": 0.00173,
-      "marginal_sharpe_per_pp": 0.016001
+      "risk_share": 0.001733,
+      "marginal_sharpe_per_pp": 0.015991
      },
      {
       "ticker": "IWM",
-      "weight": 0.002938,
+      "weight": 0.002942,
       "excess_return_annual": 0.071694,
-      "sharpe_contribution": 0.000663,
+      "sharpe_contribution": 0.000664,
       "return_share": null,
-      "risk_share": 0.001376,
-      "marginal_sharpe_per_pp": 0.002858
+      "risk_share": 0.001378,
+      "marginal_sharpe_per_pp": 0.002856
      },
      {
       "ticker": "IBM",
-      "weight": 0.004897,
+      "weight": 0.004903,
       "excess_return_annual": 0.035223,
       "sharpe_contribution": 0.000543,
       "return_share": null,
       "risk_share": 0.001439,
-      "marginal_sharpe_per_pp": 0.001486
+      "marginal_sharpe_per_pp": 0.001484
      },
      {
       "ticker": "FLY",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": 0.38348,
-      "sharpe_contribution": 0.000525,
+      "sharpe_contribution": 0.000526,
       "return_share": null,
-      "risk_share": 0.001012,
-      "marginal_sharpe_per_pp": 0.015053
+      "risk_share": 0.001014,
+      "marginal_sharpe_per_pp": 0.015045
      },
      {
       "ticker": "DIS",
-      "weight": 0.000653,
+      "weight": 0.000654,
       "excess_return_annual": 0.126317,
-      "sharpe_contribution": 0.000259,
+      "sharpe_contribution": 0.00026,
       "return_share": null,
       "risk_share": 0.000104,
-      "marginal_sharpe_per_pp": 0.004179
+      "marginal_sharpe_per_pp": 0.00418
      },
      {
       "ticker": "GME",
@@ -2953,25 +2912,25 @@
       "sharpe_contribution": 0.0,
       "return_share": null,
       "risk_share": 0.0,
-      "marginal_sharpe_per_pp": 0.039851
+      "marginal_sharpe_per_pp": 0.039865
      },
      {
       "ticker": "LUNR",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": -0.001058,
       "sharpe_contribution": -1e-06,
       "return_share": null,
-      "risk_share": 0.000789,
-      "marginal_sharpe_per_pp": 0.003074
+      "risk_share": 0.00079,
+      "marginal_sharpe_per_pp": 0.00306
      },
      {
       "ticker": "NCLH",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": -0.089938,
       "sharpe_contribution": -0.000216,
       "return_share": null,
       "risk_share": 0.000504,
-      "marginal_sharpe_per_pp": -0.001978
+      "marginal_sharpe_per_pp": -0.001984
      },
      {
       "ticker": "SRFM",
@@ -2980,268 +2939,259 @@
       "sharpe_contribution": -0.000332,
       "return_share": null,
       "risk_share": 0.000194,
-      "marginal_sharpe_per_pp": -0.028184
+      "marginal_sharpe_per_pp": -0.028212
      },
      {
       "ticker": "ORLY",
-      "weight": 0.002612,
+      "weight": 0.002615,
       "excess_return_annual": -0.047308,
       "sharpe_contribution": -0.000389,
       "return_share": null,
       "risk_share": -7.4e-05,
-      "marginal_sharpe_per_pp": -0.001524
+      "marginal_sharpe_per_pp": -0.001525
      },
      {
       "ticker": "LTRX",
-      "weight": 0.001088,
+      "weight": 0.00109,
       "excess_return_annual": -0.141669,
-      "sharpe_contribution": -0.000485,
+      "sharpe_contribution": -0.000486,
       "return_share": null,
-      "risk_share": 0.001843,
-      "marginal_sharpe_per_pp": -0.002277
+      "risk_share": 0.001846,
+      "marginal_sharpe_per_pp": -0.00229
      },
      {
       "ticker": "NKLR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.463886,
-      "sharpe_contribution": -0.000794,
+      "sharpe_contribution": -0.000795,
       "return_share": null,
-      "risk_share": 0.000898,
-      "marginal_sharpe_per_pp": -0.012468
+      "risk_share": 0.000899,
+      "marginal_sharpe_per_pp": -0.012487
      },
      {
       "ticker": "JPM",
-      "weight": 0.004462,
+      "weight": 0.004467,
       "excess_return_annual": -0.059929,
-      "sharpe_contribution": -0.000841,
+      "sharpe_contribution": -0.000843,
       "return_share": null,
-      "risk_share": 0.001291,
-      "marginal_sharpe_per_pp": -0.001513
-     },
-     {
-      "ticker": "HOOD",
-      "weight": 0.001197,
-      "excess_return_annual": -0.240134,
-      "sharpe_contribution": -0.000904,
-      "return_share": null,
-      "risk_share": 0.00171,
-      "marginal_sharpe_per_pp": -0.005715
+      "risk_share": 0.001292,
+      "marginal_sharpe_per_pp": -0.001516
      },
      {
       "ticker": "OKLO",
-      "weight": 0.000326,
+      "weight": 0.000327,
       "excess_return_annual": -0.924318,
-      "sharpe_contribution": -0.000949,
+      "sharpe_contribution": -0.000951,
       "return_share": null,
-      "risk_share": 0.000666,
-      "marginal_sharpe_per_pp": -0.02645
+      "risk_share": 0.000667,
+      "marginal_sharpe_per_pp": -0.026479
      },
      {
       "ticker": "HIMS",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.559271,
-      "sharpe_contribution": -0.000957,
+      "sharpe_contribution": -0.000959,
       "return_share": null,
       "risk_share": 0.000745,
-      "marginal_sharpe_per_pp": -0.015831
+      "marginal_sharpe_per_pp": -0.01585
      },
      {
       "ticker": "MSTR",
-      "weight": 0.000544,
+      "weight": 0.000545,
       "excess_return_annual": -0.64655,
-      "sharpe_contribution": -0.001107,
+      "sharpe_contribution": -0.001108,
       "return_share": null,
       "risk_share": 0.000803,
-      "marginal_sharpe_per_pp": -0.018438
+      "marginal_sharpe_per_pp": -0.018461
      },
      {
       "ticker": "ACHR",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -0.828202,
-      "sharpe_contribution": -0.001134,
+      "sharpe_contribution": -0.001136,
       "return_share": null,
       "risk_share": 0.000612,
-      "marginal_sharpe_per_pp": -0.024243
+      "marginal_sharpe_per_pp": -0.024266
      },
      {
       "ticker": "BAER",
       "weight": 0.000218,
       "excess_return_annual": -1.71921,
-      "sharpe_contribution": -0.001177,
+      "sharpe_contribution": -0.001179,
       "return_share": null,
-      "risk_share": 0.000182,
-      "marginal_sharpe_per_pp": -0.052998
+      "risk_share": 0.000183,
+      "marginal_sharpe_per_pp": -0.053032
      },
      {
       "ticker": "ISRG",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": -0.30192,
-      "sharpe_contribution": -0.001344,
+      "sharpe_contribution": -0.001346,
       "return_share": null,
-      "risk_share": 0.000329,
-      "marginal_sharpe_per_pp": -0.009197
+      "risk_share": 0.00033,
+      "marginal_sharpe_per_pp": -0.009204
      },
      {
       "ticker": "IREN",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.490621,
-      "sharpe_contribution": -0.001511,
+      "sharpe_contribution": -0.001514,
       "return_share": null,
-      "risk_share": 0.002382,
-      "marginal_sharpe_per_pp": -0.012304
+      "risk_share": 0.002385,
+      "marginal_sharpe_per_pp": -0.012327
      },
      {
       "ticker": "BULL",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.493387,
-      "sharpe_contribution": -0.00152,
+      "sharpe_contribution": -0.001523,
       "return_share": null,
-      "risk_share": 0.001087,
-      "marginal_sharpe_per_pp": -0.014092
+      "risk_share": 0.001086,
+      "marginal_sharpe_per_pp": -0.01411
      },
      {
       "ticker": "QS",
-      "weight": 0.000435,
+      "weight": 0.000436,
       "excess_return_annual": -1.211107,
-      "sharpe_contribution": -0.001658,
+      "sharpe_contribution": -0.001661,
       "return_share": null,
-      "risk_share": 0.000619,
-      "marginal_sharpe_per_pp": -0.036264
+      "risk_share": 0.00062,
+      "marginal_sharpe_per_pp": -0.036293
      },
      {
       "ticker": "TSLA",
-      "weight": 0.006747,
+      "weight": 0.006755,
       "excess_return_annual": -0.100989,
-      "sharpe_contribution": -0.002143,
+      "sharpe_contribution": -0.002147,
       "return_share": null,
-      "risk_share": 0.006645,
-      "marginal_sharpe_per_pp": -0.001909
+      "risk_share": 0.006654,
+      "marginal_sharpe_per_pp": -0.001918
      },
      {
       "ticker": "ONDS",
-      "weight": 0.001741,
+      "weight": 0.001743,
       "excess_return_annual": -0.439718,
-      "sharpe_contribution": -0.002408,
+      "sharpe_contribution": -0.002412,
       "return_share": null,
-      "risk_share": 0.003467,
-      "marginal_sharpe_per_pp": -0.011269
+      "risk_share": 0.003471,
+      "marginal_sharpe_per_pp": -0.01129
      },
      {
       "ticker": "KRKNF",
-      "weight": 0.001524,
+      "weight": 0.001525,
       "excess_return_annual": -0.507859,
-      "sharpe_contribution": -0.002434,
+      "sharpe_contribution": -0.002438,
       "return_share": null,
-      "risk_share": 0.001896,
-      "marginal_sharpe_per_pp": -0.014373
+      "risk_share": 0.001899,
+      "marginal_sharpe_per_pp": -0.014389
      },
      {
       "ticker": "GS",
-      "weight": 0.023289,
+      "weight": 0.023317,
       "excess_return_annual": -0.033636,
-      "sharpe_contribution": -0.002464,
+      "sharpe_contribution": -0.002468,
       "return_share": null,
-      "risk_share": 0.016726,
-      "marginal_sharpe_per_pp": -0.000134
+      "risk_share": 0.016745,
+      "marginal_sharpe_per_pp": -0.00014
      },
      {
       "ticker": "NNE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -0.888291,
-      "sharpe_contribution": -0.002737,
+      "sharpe_contribution": -0.002741,
       "return_share": null,
-      "risk_share": 0.002046,
-      "marginal_sharpe_per_pp": -0.025254
+      "risk_share": 0.002048,
+      "marginal_sharpe_per_pp": -0.025282
      },
      {
       "ticker": "SERV",
-      "weight": 0.000762,
+      "weight": 0.000763,
       "excess_return_annual": -1.2605,
-      "sharpe_contribution": -0.00302,
+      "sharpe_contribution": -0.003025,
       "return_share": null,
-      "risk_share": 0.00142,
-      "marginal_sharpe_per_pp": -0.03725
+      "risk_share": 0.001422,
+      "marginal_sharpe_per_pp": -0.037283
      },
      {
       "ticker": "QBTS",
-      "weight": 0.002068,
+      "weight": 0.00207,
       "excess_return_annual": -0.59966,
-      "sharpe_contribution": -0.0039,
+      "sharpe_contribution": -0.003907,
       "return_share": null,
-      "risk_share": 0.0045,
-      "marginal_sharpe_per_pp": -0.016062
+      "risk_share": 0.004504,
+      "marginal_sharpe_per_pp": -0.016087
      },
      {
       "ticker": "TE",
-      "weight": 0.000979,
+      "weight": 0.000981,
       "excess_return_annual": -1.467812,
-      "sharpe_contribution": -0.004522,
+      "sharpe_contribution": -0.00453,
       "return_share": null,
-      "risk_share": 0.00198,
-      "marginal_sharpe_per_pp": -0.043568
+      "risk_share": 0.001983,
+      "marginal_sharpe_per_pp": -0.043604
      },
      {
       "ticker": "VELO",
-      "weight": 0.002829,
+      "weight": 0.002833,
       "excess_return_annual": -0.516663,
-      "sharpe_contribution": -0.004598,
+      "sharpe_contribution": -0.004606,
       "return_share": null,
-      "risk_share": 0.00724,
-      "marginal_sharpe_per_pp": -0.012959
+      "risk_share": 0.007255,
+      "marginal_sharpe_per_pp": -0.012983
      },
      {
       "ticker": "SMR",
-      "weight": 0.001415,
+      "weight": 0.001416,
       "excess_return_annual": -1.31852,
-      "sharpe_contribution": -0.005867,
+      "sharpe_contribution": -0.005877,
       "return_share": null,
-      "risk_share": 0.002813,
-      "marginal_sharpe_per_pp": -0.038915
+      "risk_share": 0.002817,
+      "marginal_sharpe_per_pp": -0.03895
      },
      {
       "ticker": "GOOGL",
-      "weight": 0.024377,
+      "weight": 0.024406,
       "excess_return_annual": -0.085715,
-      "sharpe_contribution": -0.006572,
+      "sharpe_contribution": -0.006583,
       "return_share": null,
-      "risk_share": 0.013378,
-      "marginal_sharpe_per_pp": -0.00199
+      "risk_share": 0.0134,
+      "marginal_sharpe_per_pp": -0.001995
      },
      {
       "ticker": "MSFT",
-      "weight": 0.055936,
+      "weight": 0.056003,
       "excess_return_annual": -0.064149,
-      "sharpe_contribution": -0.011287,
+      "sharpe_contribution": -0.011306,
       "return_share": null,
-      "risk_share": 0.026513,
-      "marginal_sharpe_per_pp": -0.001408
+      "risk_share": 0.026546,
+      "marginal_sharpe_per_pp": -0.001412
      },
      {
       "ticker": "VUG",
-      "weight": 0.303189,
+      "weight": 0.303552,
       "excess_return_annual": -0.012857,
-      "sharpe_contribution": -0.012261,
+      "sharpe_contribution": -0.012282,
       "return_share": null,
-      "risk_share": 0.194048,
-      "marginal_sharpe_per_pp": 0.000419
+      "risk_share": 0.194352,
+      "marginal_sharpe_per_pp": 0.000415
      },
      {
       "ticker": "NVDA",
-      "weight": 0.103493,
+      "weight": 0.103617,
       "excess_return_annual": -0.200035,
-      "sharpe_contribution": -0.065117,
+      "sharpe_contribution": -0.065229,
       "return_share": null,
-      "risk_share": 0.135271,
-      "marginal_sharpe_per_pp": -0.00461
+      "risk_share": 0.135507,
+      "marginal_sharpe_per_pp": -0.004622
      },
      {
       "ticker": "ASTS",
-      "weight": 0.115682,
+      "weight": 0.11582,
       "excess_return_annual": -0.522312,
-      "sharpe_contribution": -0.190052,
+      "sharpe_contribution": -0.190377,
       "return_share": null,
-      "risk_share": 0.311887,
-      "marginal_sharpe_per_pp": -0.01296
+      "risk_share": 0.312514,
+      "marginal_sharpe_per_pp": -0.012984
      }
     ]
    }
@@ -3252,43 +3202,43 @@
   "observations": 1220,
   "data_through": "2026-10-30",
   "note": "Ken French updates monthly; loadings run through prior month-end.",
-  "r_squared": 0.8065369297802987,
-  "annualised_alpha": 0.18049901736573282,
+  "r_squared": 0.8060709069399548,
+  "annualised_alpha": 0.18017297080553418,
   "loadings": [
    {
     "factor": "Mkt-RF",
-    "beta": 1.297352012086692,
-    "t_stat": 51.57022122826685,
+    "beta": 1.2969689458067386,
+    "t_stat": 51.51400203078337,
     "significant_95": true
    },
    {
     "factor": "SMB",
-    "beta": 0.02110721069784089,
-    "t_stat": 0.4804278724252148,
+    "beta": 0.020237942666056764,
+    "t_stat": 0.46027592518169214,
     "significant_95": false
    },
    {
     "factor": "HML",
-    "beta": -0.34356184124679906,
-    "t_stat": -8.8748057534993,
+    "beta": -0.34357306895057266,
+    "t_stat": -8.86803905918625,
     "significant_95": true
    },
    {
     "factor": "RMW",
-    "beta": -0.2297131693250456,
-    "t_stat": -5.529826131825636,
+    "beta": -0.22821896396596325,
+    "t_stat": -5.489488259854586,
     "significant_95": true
    },
    {
     "factor": "CMA",
-    "beta": -0.1582171851322639,
-    "t_stat": -3.145161458371363,
+    "beta": -0.15784946291809815,
+    "t_stat": -3.1353566424839863,
     "significant_95": true
    },
    {
     "factor": "Mom",
-    "beta": 0.07734815153280236,
-    "t_stat": 3.1902151711767233,
+    "beta": 0.07751569879085395,
+    "t_stat": 3.1945835536727887,
     "significant_95": true
    }
   ]
@@ -3307,10 +3257,10 @@
   "rates_2022": {
    "label": "2022",
    "available": true,
-   "portfolio_return": -0.32769175656248584,
-   "benchmark_return": -0.24059241596338055,
-   "tickers_with_history": 49,
-   "of_total": 55,
+   "portfolio_return": -0.32772804930341637,
+   "benchmark_return": -0.2405921421353604,
+   "tickers_with_history": 48,
+   "of_total": 54,
    "note": "Names without history in this window contribute zero, so the drawdown is understated for a book this young."
   },
   "q4_2018": {
@@ -3323,425 +3273,416 @@
   "available": true,
   "method": "additive: weight x annualised excess return / portfolio volatility",
   "observations": 1253,
-  "sharpe": 0.792081,
-  "excess_return_annual": 0.245148,
-  "volatility_annual": 0.309498,
-  "identity_residual": 1.1102230246251565e-16,
+  "sharpe": 0.791498,
+  "excess_return_annual": 0.244868,
+  "volatility_annual": 0.309373,
+  "identity_residual": 0.0,
   "return_shares_meaningful": true,
   "positions": [
    {
     "ticker": "ASTS",
-    "weight": 0.115682,
+    "weight": 0.11582,
     "excess_return_annual": 0.776231,
-    "sharpe_contribution": 0.290133,
-    "return_share": 0.366293,
-    "risk_share": 0.296373,
-    "marginal_sharpe_per_pp": 0.004787
+    "sharpe_contribution": 0.290599,
+    "return_share": 0.367151,
+    "risk_share": 0.296962,
+    "marginal_sharpe_per_pp": 0.004797
    },
    {
     "ticker": "NVDA",
-    "weight": 0.103493,
+    "weight": 0.103617,
     "excess_return_annual": 0.4326,
-    "sharpe_contribution": 0.144657,
-    "return_share": 0.18263,
-    "risk_share": 0.13901,
-    "marginal_sharpe_per_pp": 0.003338
+    "sharpe_contribution": 0.14489,
+    "return_share": 0.183057,
+    "risk_share": 0.139234,
+    "marginal_sharpe_per_pp": 0.003348
    },
    {
     "ticker": "VUG",
-    "weight": 0.303189,
+    "weight": 0.303552,
     "excess_return_annual": 0.089367,
-    "sharpe_contribution": 0.087545,
-    "return_share": 0.110525,
-    "risk_share": 0.205972,
-    "marginal_sharpe_per_pp": -0.002494
+    "sharpe_contribution": 0.087685,
+    "return_share": 0.110784,
+    "risk_share": 0.206268,
+    "marginal_sharpe_per_pp": -0.00249
    },
    {
     "ticker": "PLTR",
-    "weight": 0.013168,
+    "weight": 0.013184,
     "excess_return_annual": 0.665752,
-    "sharpe_contribution": 0.028325,
-    "return_share": 0.03576,
-    "risk_share": 0.016937,
-    "marginal_sharpe_per_pp": 0.011323
+    "sharpe_contribution": 0.028371,
+    "return_share": 0.035844,
+    "risk_share": 0.016952,
+    "marginal_sharpe_per_pp": 0.011342
    },
    {
     "ticker": "VOOG",
-    "weight": 0.09359,
+    "weight": 0.093702,
     "excess_return_annual": 0.089142,
-    "sharpe_contribution": 0.026956,
-    "return_share": 0.034032,
-    "risk_share": 0.060827,
-    "marginal_sharpe_per_pp": -0.002268
+    "sharpe_contribution": 0.026999,
+    "return_share": 0.034111,
+    "risk_share": 0.060916,
+    "marginal_sharpe_per_pp": -0.002264
    },
    {
     "ticker": "AAPL",
-    "weight": 0.048645,
+    "weight": 0.048703,
     "excess_return_annual": 0.141685,
-    "sharpe_contribution": 0.022269,
-    "return_share": 0.028115,
-    "risk_share": 0.026669,
-    "marginal_sharpe_per_pp": 0.000235
+    "sharpe_contribution": 0.022305,
+    "return_share": 0.028181,
+    "risk_share": 0.026711,
+    "marginal_sharpe_per_pp": 0.000239
    },
    {
     "ticker": "RKLB",
-    "weight": 0.011209,
+    "weight": 0.011222,
     "excess_return_annual": 0.591051,
-    "sharpe_contribution": 0.021406,
-    "return_share": 0.027025,
-    "risk_share": 0.01746,
-    "marginal_sharpe_per_pp": 0.006759
+    "sharpe_contribution": 0.02144,
+    "return_share": 0.027088,
+    "risk_share": 0.017479,
+    "marginal_sharpe_per_pp": 0.006777
    },
    {
     "ticker": "DELL",
-    "weight": 0.010991,
+    "weight": 0.011005,
     "excess_return_annual": 0.525421,
-    "sharpe_contribution": 0.01866,
-    "return_share": 0.023558,
-    "risk_share": 0.010632,
-    "marginal_sharpe_per_pp": 0.009315
+    "sharpe_contribution": 0.01869,
+    "return_share": 0.023613,
+    "risk_share": 0.010648,
+    "marginal_sharpe_per_pp": 0.009325
    },
    {
     "ticker": "AMD",
-    "weight": 0.012733,
+    "weight": 0.012748,
     "excess_return_annual": 0.409735,
-    "sharpe_contribution": 0.016856,
-    "return_share": 0.021281,
-    "risk_share": 0.017049,
-    "marginal_sharpe_per_pp": 0.002632
+    "sharpe_contribution": 0.016883,
+    "return_share": 0.021331,
+    "risk_share": 0.017076,
+    "marginal_sharpe_per_pp": 0.002642
    },
    {
     "ticker": "QQQ",
-    "weight": 0.044619,
+    "weight": 0.044672,
     "excess_return_annual": 0.11205,
-    "sharpe_contribution": 0.016154,
-    "return_share": 0.020394,
-    "risk_share": 0.031024,
-    "marginal_sharpe_per_pp": -0.001887
+    "sharpe_contribution": 0.016179,
+    "return_share": 0.020442,
+    "risk_share": 0.03107,
+    "marginal_sharpe_per_pp": -0.001883
    },
    {
     "ticker": "GS",
-    "weight": 0.023289,
+    "weight": 0.023317,
     "excess_return_annual": 0.189736,
-    "sharpe_contribution": 0.014277,
-    "return_share": 0.018025,
-    "risk_share": 0.013169,
-    "marginal_sharpe_per_pp": 0.001652
+    "sharpe_contribution": 0.0143,
+    "return_share": 0.018067,
+    "risk_share": 0.013182,
+    "marginal_sharpe_per_pp": 0.001658
    },
    {
     "ticker": "MSFT",
-    "weight": 0.055936,
+    "weight": 0.056003,
     "excess_return_annual": 0.077854,
-    "sharpe_contribution": 0.014071,
-    "return_share": 0.017764,
-    "risk_share": 0.033719,
-    "marginal_sharpe_per_pp": -0.002259
+    "sharpe_contribution": 0.014093,
+    "return_share": 0.017806,
+    "risk_share": 0.033775,
+    "marginal_sharpe_per_pp": -0.002257
    },
    {
     "ticker": "GOOGL",
-    "weight": 0.024377,
+    "weight": 0.024406,
     "excess_return_annual": 0.158914,
-    "sharpe_contribution": 0.012516,
-    "return_share": 0.015802,
-    "risk_share": 0.016135,
-    "marginal_sharpe_per_pp": -0.000108
+    "sharpe_contribution": 0.012537,
+    "return_share": 0.015839,
+    "risk_share": 0.01616,
+    "marginal_sharpe_per_pp": -0.000104
    },
    {
     "ticker": "AMZN",
-    "weight": 0.029383,
+    "weight": 0.029418,
     "excess_return_annual": 0.121288,
-    "sharpe_contribution": 0.011515,
-    "return_share": 0.014537,
-    "risk_share": 0.023225,
-    "marginal_sharpe_per_pp": -0.002342
+    "sharpe_contribution": 0.011533,
+    "return_share": 0.014571,
+    "risk_share": 0.023259,
+    "marginal_sharpe_per_pp": -0.002337
    },
    {
     "ticker": "META",
-    "weight": 0.010665,
+    "weight": 0.010678,
     "excess_return_annual": 0.22789,
-    "sharpe_contribution": 0.007853,
-    "return_share": 0.009914,
-    "risk_share": 0.009102,
-    "marginal_sharpe_per_pp": 0.000603
+    "sharpe_contribution": 0.007865,
+    "return_share": 0.009937,
+    "risk_share": 0.009116,
+    "marginal_sharpe_per_pp": 0.000609
    },
    {
     "ticker": "QQQM",
-    "weight": 0.018174,
+    "weight": 0.018196,
     "excess_return_annual": 0.112262,
-    "sharpe_contribution": 0.006592,
-    "return_share": 0.008322,
-    "risk_share": 0.012533,
-    "marginal_sharpe_per_pp": -0.001835
+    "sharpe_contribution": 0.006603,
+    "return_share": 0.008342,
+    "risk_share": 0.012551,
+    "marginal_sharpe_per_pp": -0.001831
    },
    {
     "ticker": "NBIS",
-    "weight": 0.002938,
+    "weight": 0.002942,
     "excess_return_annual": 0.577089,
-    "sharpe_contribution": 0.005479,
-    "return_share": 0.006917,
-    "risk_share": 0.002768,
-    "marginal_sharpe_per_pp": 0.011184
+    "sharpe_contribution": 0.005488,
+    "return_share": 0.006933,
+    "risk_share": 0.002771,
+    "marginal_sharpe_per_pp": 0.011197
    },
    {
     "ticker": "QBTS",
-    "weight": 0.002068,
+    "weight": 0.00207,
     "excess_return_annual": 0.794283,
-    "sharpe_contribution": 0.005306,
-    "return_share": 0.006699,
-    "risk_share": 0.00275,
-    "marginal_sharpe_per_pp": 0.015129
+    "sharpe_contribution": 0.005315,
+    "return_share": 0.006715,
+    "risk_share": 0.002752,
+    "marginal_sharpe_per_pp": 0.015152
    },
    {
     "ticker": "TQQQ",
-    "weight": 0.005115,
+    "weight": 0.005121,
     "excess_return_annual": 0.294056,
-    "sharpe_contribution": 0.00486,
-    "return_share": 0.006135,
-    "risk_share": 0.010545,
-    "marginal_sharpe_per_pp": -0.00683
+    "sharpe_contribution": 0.004867,
+    "return_share": 0.00615,
+    "risk_share": 0.010561,
+    "marginal_sharpe_per_pp": -0.006818
    },
    {
     "ticker": "IUSG",
-    "weight": 0.016324,
+    "weight": 0.016343,
     "excess_return_annual": 0.087044,
-    "sharpe_contribution": 0.004591,
-    "return_share": 0.005796,
-    "risk_share": 0.010457,
-    "marginal_sharpe_per_pp": -0.002262
+    "sharpe_contribution": 0.004598,
+    "return_share": 0.00581,
+    "risk_share": 0.010472,
+    "marginal_sharpe_per_pp": -0.002258
    },
    {
     "ticker": "TSLA",
-    "weight": 0.006747,
+    "weight": 0.006755,
     "excess_return_annual": 0.188519,
-    "sharpe_contribution": 0.00411,
-    "return_share": 0.005189,
-    "risk_share": 0.007851,
-    "marginal_sharpe_per_pp": -0.003125
+    "sharpe_contribution": 0.004116,
+    "return_share": 0.005201,
+    "risk_share": 0.00786,
+    "marginal_sharpe_per_pp": -0.003115
    },
    {
     "ticker": "AVGO",
-    "weight": 0.002285,
+    "weight": 0.002288,
     "excess_return_annual": 0.449553,
-    "sharpe_contribution": 0.00332,
-    "return_share": 0.004191,
-    "risk_share": 0.002178,
-    "marginal_sharpe_per_pp": 0.006977
+    "sharpe_contribution": 0.003325,
+    "return_share": 0.004201,
+    "risk_share": 0.002181,
+    "marginal_sharpe_per_pp": 0.006986
    },
    {
     "ticker": "IBM",
-    "weight": 0.004897,
+    "weight": 0.004903,
     "excess_return_annual": 0.203245,
-    "sharpe_contribution": 0.003216,
-    "return_share": 0.00406,
-    "risk_share": 0.00131,
-    "marginal_sharpe_per_pp": 0.004448
+    "sharpe_contribution": 0.003221,
+    "return_share": 0.00407,
+    "risk_share": 0.001312,
+    "marginal_sharpe_per_pp": 0.004452
    },
    {
     "ticker": "ONDS",
-    "weight": 0.001741,
+    "weight": 0.001743,
     "excess_return_annual": 0.512847,
-    "sharpe_contribution": 0.002885,
-    "return_share": 0.003643,
-    "risk_share": 0.002641,
-    "marginal_sharpe_per_pp": 0.004557
+    "sharpe_contribution": 0.00289,
+    "return_share": 0.003651,
+    "risk_share": 0.002643,
+    "marginal_sharpe_per_pp": 0.004576
    },
    {
     "ticker": "KRKNF",
-    "weight": 0.001524,
+    "weight": 0.001525,
     "excess_return_annual": 0.585767,
-    "sharpe_contribution": 0.002884,
-    "return_share": 0.00364,
-    "risk_share": 0.000972,
-    "marginal_sharpe_per_pp": 0.013875
+    "sharpe_contribution": 0.002888,
+    "return_share": 0.003649,
+    "risk_share": 0.000973,
+    "marginal_sharpe_per_pp": 0.013886
    },
    {
     "ticker": "JPM",
-    "weight": 0.004462,
+    "weight": 0.004467,
     "excess_return_annual": 0.154821,
-    "sharpe_contribution": 0.002232,
-    "return_share": 0.002818,
-    "risk_share": 0.001659,
-    "marginal_sharpe_per_pp": 0.002056
+    "sharpe_contribution": 0.002236,
+    "return_share": 0.002824,
+    "risk_share": 0.001661,
+    "marginal_sharpe_per_pp": 0.002061
    },
    {
     "ticker": "IREN",
-    "weight": 0.000979,
+    "weight": 0.000981,
     "excess_return_annual": 0.588241,
-    "sharpe_contribution": 0.001862,
-    "return_share": 0.00235,
-    "risk_share": 0.001818,
-    "marginal_sharpe_per_pp": 0.004302
-   },
-   {
-    "ticker": "HOOD",
-    "weight": 0.001197,
-    "excess_return_annual": 0.47858,
-    "sharpe_contribution": 0.001851,
-    "return_share": 0.002337,
-    "risk_share": 0.001605,
-    "marginal_sharpe_per_pp": 0.004842
+    "sharpe_contribution": 0.001865,
+    "return_share": 0.002356,
+    "risk_share": 0.00182,
+    "marginal_sharpe_per_pp": 0.004326
    },
    {
     "ticker": "NNE",
-    "weight": 0.000979,
+    "weight": 0.000981,
     "excess_return_annual": 0.50213,
-    "sharpe_contribution": 0.001589,
-    "return_share": 0.002006,
-    "risk_share": 0.001008,
-    "marginal_sharpe_per_pp": 0.008069
+    "sharpe_contribution": 0.001592,
+    "return_share": 0.002011,
+    "risk_share": 0.00101,
+    "marginal_sharpe_per_pp": 0.008081
    },
    {
     "ticker": "SCHA",
-    "weight": 0.006965,
+    "weight": 0.006973,
     "excess_return_annual": 0.054793,
-    "sharpe_contribution": 0.001233,
-    "return_share": 0.001557,
-    "risk_share": 0.00378,
-    "marginal_sharpe_per_pp": -0.002529
+    "sharpe_contribution": 0.001235,
+    "return_share": 0.00156,
+    "risk_share": 0.003785,
+    "marginal_sharpe_per_pp": -0.002525
    },
    {
     "ticker": "BULL",
-    "weight": 0.000979,
+    "weight": 0.000981,
     "excess_return_annual": 0.348489,
-    "sharpe_contribution": 0.001103,
-    "return_share": 0.001392,
+    "sharpe_contribution": 0.001105,
+    "return_share": 0.001396,
     "risk_share": 0.00035,
-    "marginal_sharpe_per_pp": 0.008428
+    "marginal_sharpe_per_pp": 0.00844
    },
    {
     "ticker": "ORLY",
-    "weight": 0.002612,
+    "weight": 0.002615,
     "excess_return_annual": 0.12636,
-    "sharpe_contribution": 0.001066,
-    "return_share": 0.001346,
+    "sharpe_contribution": 0.001068,
+    "return_share": 0.001349,
     "risk_share": 0.00026,
-    "marginal_sharpe_per_pp": 0.003294
+    "marginal_sharpe_per_pp": 0.003296
    },
    {
     "ticker": "LUNR",
-    "weight": 0.000326,
+    "weight": 0.000327,
     "excess_return_annual": 0.948532,
-    "sharpe_contribution": 0.001001,
-    "return_share": 0.001263,
+    "sharpe_contribution": 0.001002,
+    "return_share": 0.001266,
     "risk_share": 0.000318,
-    "marginal_sharpe_per_pp": 0.022929
+    "marginal_sharpe_per_pp": 0.022948
    },
    {
     "ticker": "RDW",
-    "weight": 0.000653,
+    "weight": 0.000654,
     "excess_return_annual": 0.394659,
-    "sharpe_contribution": 0.000833,
-    "return_share": 0.001051,
-    "risk_share": 0.001044,
-    "marginal_sharpe_per_pp": 8.8e-05
+    "sharpe_contribution": 0.000834,
+    "return_share": 0.001054,
+    "risk_share": 0.001045,
+    "marginal_sharpe_per_pp": 0.000104
    },
    {
     "ticker": "HIMS",
-    "weight": 0.000544,
+    "weight": 0.000545,
     "excess_return_annual": 0.470031,
-    "sharpe_contribution": 0.000826,
-    "return_share": 0.001043,
-    "risk_share": 0.000664,
-    "marginal_sharpe_per_pp": 0.005518
+    "sharpe_contribution": 0.000828,
+    "return_share": 0.001046,
+    "risk_share": 0.000665,
+    "marginal_sharpe_per_pp": 0.005536
    },
    {
     "ticker": "SMR",
-    "weight": 0.001415,
+    "weight": 0.001416,
     "excess_return_annual": 0.167836,
-    "sharpe_contribution": 0.000767,
-    "return_share": 0.000969,
-    "risk_share": 0.001683,
-    "marginal_sharpe_per_pp": -0.003997
+    "sharpe_contribution": 0.000768,
+    "return_share": 0.000971,
+    "risk_share": 0.001684,
+    "marginal_sharpe_per_pp": -0.003984
    },
    {
     "ticker": "MSTR",
-    "weight": 0.000544,
+    "weight": 0.000545,
     "excess_return_annual": 0.402787,
-    "sharpe_contribution": 0.000708,
-    "return_share": 0.000894,
-    "risk_share": 0.000867,
-    "marginal_sharpe_per_pp": 0.000387
+    "sharpe_contribution": 0.000709,
+    "return_share": 0.000896,
+    "risk_share": 0.000868,
+    "marginal_sharpe_per_pp": 0.000413
    },
    {
     "ticker": "DE",
-    "weight": 0.001524,
+    "weight": 0.001525,
     "excess_return_annual": 0.142121,
-    "sharpe_contribution": 0.0007,
-    "return_share": 0.000883,
-    "risk_share": 0.000457,
-    "marginal_sharpe_per_pp": 0.002214
+    "sharpe_contribution": 0.000701,
+    "return_share": 0.000885,
+    "risk_share": 0.000458,
+    "marginal_sharpe_per_pp": 0.002217
    },
    {
     "ticker": "SERV",
-    "weight": 0.000762,
+    "weight": 0.000763,
     "excess_return_annual": 0.249331,
-    "sharpe_contribution": 0.000614,
-    "return_share": 0.000775,
-    "risk_share": 0.000774,
-    "marginal_sharpe_per_pp": 6e-06
+    "sharpe_contribution": 0.000615,
+    "return_share": 0.000777,
+    "risk_share": 0.000775,
+    "marginal_sharpe_per_pp": 2e-05
    },
    {
     "ticker": "OKLO",
-    "weight": 0.000326,
+    "weight": 0.000327,
     "excess_return_annual": 0.51659,
-    "sharpe_contribution": 0.000545,
-    "return_share": 0.000688,
+    "sharpe_contribution": 0.000546,
+    "return_share": 0.00069,
     "risk_share": 0.000342,
-    "marginal_sharpe_per_pp": 0.008399
+    "marginal_sharpe_per_pp": 0.008414
    },
    {
     "ticker": "IWM",
-    "weight": 0.002938,
+    "weight": 0.002942,
     "excess_return_annual": 0.04751,
-    "sharpe_contribution": 0.000451,
-    "return_share": 0.000569,
-    "risk_share": 0.001609,
-    "marginal_sharpe_per_pp": -0.002803
+    "sharpe_contribution": 0.000452,
+    "return_share": 0.000571,
+    "risk_share": 0.001611,
+    "marginal_sharpe_per_pp": -0.002799
    },
    {
     "ticker": "LTRX",
-    "weight": 0.001088,
+    "weight": 0.00109,
     "excess_return_annual": 0.107976,
     "sharpe_contribution": 0.00038,
-    "return_share": 0.000479,
-    "risk_share": 0.001096,
-    "marginal_sharpe_per_pp": -0.00449
+    "return_share": 0.00048,
+    "risk_share": 0.001098,
+    "marginal_sharpe_per_pp": -0.004486
    },
    {
     "ticker": "ISRG",
-    "weight": 0.001415,
+    "weight": 0.001416,
     "excess_return_annual": 0.068693,
-    "sharpe_contribution": 0.000314,
-    "return_share": 0.000396,
-    "risk_share": 0.000806,
-    "marginal_sharpe_per_pp": -0.002293
+    "sharpe_contribution": 0.000315,
+    "return_share": 0.000397,
+    "risk_share": 0.000807,
+    "marginal_sharpe_per_pp": -0.002289
    },
    {
     "ticker": "NCLH",
-    "weight": 0.000762,
+    "weight": 0.000763,
     "excess_return_annual": 0.102814,
     "sharpe_contribution": 0.000253,
-    "return_share": 0.000319,
-    "risk_share": 0.000708,
-    "marginal_sharpe_per_pp": -0.004044
+    "return_share": 0.00032,
+    "risk_share": 0.000709,
+    "marginal_sharpe_per_pp": -0.004037
    },
    {
     "ticker": "ACHR",
-    "weight": 0.000435,
+    "weight": 0.000436,
     "excess_return_annual": 0.152803,
     "sharpe_contribution": 0.000215,
-    "return_share": 0.000271,
+    "return_share": 0.000272,
     "risk_share": 0.000596,
-    "marginal_sharpe_per_pp": -0.005901
+    "marginal_sharpe_per_pp": -0.005887
    },
    {
     "ticker": "GME",
     "weight": 0.000109,
     "excess_return_annual": 0.241965,
     "sharpe_contribution": 8.5e-05,
-    "return_share": 0.000107,
+    "return_share": 0.000108,
     "risk_share": 8.7e-05,
-    "marginal_sharpe_per_pp": 0.001515
+    "marginal_sharpe_per_pp": 0.001526
    },
    {
     "ticker": "AMC",
@@ -3750,16 +3691,16 @@
     "sharpe_contribution": -0.0,
     "return_share": -0.0,
     "risk_share": 0.0,
-    "marginal_sharpe_per_pp": -0.020789
+    "marginal_sharpe_per_pp": -0.020784
    },
    {
     "ticker": "DIS",
-    "weight": 0.000653,
+    "weight": 0.000654,
     "excess_return_annual": -0.013404,
     "sharpe_contribution": -2.8e-05,
     "return_share": -3.6e-05,
     "risk_share": 0.000299,
-    "marginal_sharpe_per_pp": -0.004062
+    "marginal_sharpe_per_pp": -0.004059
    },
    {
     "ticker": "SRFM",
@@ -3768,66 +3709,66 @@
     "sharpe_contribution": -5.2e-05,
     "return_share": -6.6e-05,
     "risk_share": 9.3e-05,
-    "marginal_sharpe_per_pp": -0.011573
+    "marginal_sharpe_per_pp": -0.011568
    },
    {
     "ticker": "TE",
-    "weight": 0.000979,
+    "weight": 0.000981,
     "excess_return_annual": -0.030998,
     "sharpe_contribution": -9.8e-05,
     "return_share": -0.000124,
-    "risk_share": 0.001343,
-    "marginal_sharpe_per_pp": -0.011864
+    "risk_share": 0.001344,
+    "marginal_sharpe_per_pp": -0.011853
    },
    {
     "ticker": "FLY",
-    "weight": 0.000435,
+    "weight": 0.000436,
     "excess_return_annual": -0.107191,
     "sharpe_contribution": -0.000151,
-    "return_share": -0.00019,
+    "return_share": -0.000191,
     "risk_share": 0.000246,
-    "marginal_sharpe_per_pp": -0.007934
+    "marginal_sharpe_per_pp": -0.007935
    },
    {
     "ticker": "QS",
-    "weight": 0.000435,
+    "weight": 0.000436,
     "excess_return_annual": -0.119662,
-    "sharpe_contribution": -0.000168,
-    "return_share": -0.000212,
-    "risk_share": 0.000594,
-    "marginal_sharpe_per_pp": -0.014679
+    "sharpe_contribution": -0.000169,
+    "return_share": -0.000213,
+    "risk_share": 0.000595,
+    "marginal_sharpe_per_pp": -0.014668
    },
    {
     "ticker": "BAER",
     "weight": 0.000218,
     "excess_return_annual": -0.304686,
-    "sharpe_contribution": -0.000214,
+    "sharpe_contribution": -0.000215,
     "return_share": -0.000271,
     "risk_share": 6.8e-05,
     "marginal_sharpe_per_pp": -0.012333
    },
    {
     "ticker": "NKLR",
-    "weight": 0.000544,
+    "weight": 0.000545,
     "excess_return_annual": -0.253056,
-    "sharpe_contribution": -0.000445,
-    "return_share": -0.000562,
+    "sharpe_contribution": -0.000446,
+    "return_share": -0.000563,
     "risk_share": 0.000241,
     "marginal_sharpe_per_pp": -0.011685
    },
    {
     "ticker": "VELO",
-    "weight": 0.002829,
+    "weight": 0.002833,
     "excess_return_annual": -0.199469,
-    "sharpe_contribution": -0.001824,
-    "return_share": -0.002302,
-    "risk_share": 0.004273,
-    "marginal_sharpe_per_pp": -0.018406
+    "sharpe_contribution": -0.001826,
+    "return_share": -0.002308,
+    "risk_share": 0.004279,
+    "marginal_sharpe_per_pp": -0.018403
    }
   ]
  },
  "shocks": {
-  "market_minus_10pct": -15.28,
+  "market_minus_10pct": -15.27,
   "method": "beta-implied, first order only"
  }
 }
